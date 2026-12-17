@@ -259,6 +259,35 @@ class DemoFlowIntegrationTest {
 
     // ---- Apoyo ----
 
+    @Test
+    @Config(qualifiers = ES)
+    fun syncEntryNeverRequestsAccessOrWrites() {
+        launch()
+        waitFor(hasText("Sincronizar"))
+        compose.onNode(hasText("Sincronizar")).performClick()
+        waitFor(hasText("Importar desde Mi Fitness") or hasText("Importación no disponible"))
+        visible(hasText("Xiaomi Smart Band 10"))
+        assertAbsent(hasText("Abrir Mi Fitness"))
+        assertNoRuntimePermissions()
+        assertEquals(0, storedCount())
+        compose.onNode(hasText("Cerrar")).performScrollTo().performClick()
+        waitFor(hasText("Sincronizar"))
+        assertNoRuntimePermissions()
+    }
+
+    @Test
+    @Config(qualifiers = EN)
+    fun bluetoothPanelAvailableWithoutMiFitness() {
+        launch()
+        waitFor(hasText("Sync"))
+        compose.onNode(hasText("Sync")).performClick()
+        waitFor(hasText("Xiaomi Smart Band 10"))
+        visible(hasText("Xiaomi Smart Band 10"))
+        assertAbsent(hasText("Open Mi Fitness"))
+        assertAbsent(hasText("Connected over Bluetooth"))
+        assertNoRuntimePermissions()
+    }
+
     private fun launch() {
         scenario = ActivityScenario.launch(MainActivity::class.java)
     }
@@ -318,7 +347,13 @@ class DemoFlowIntegrationTest {
         val declared = context.packageManager
             .getPackageInfo(context.packageName, PackageManager.GET_PERMISSIONS)
             .requestedPermissions.orEmpty()
-        assertTrue("permisos de plataforma declarados", declared.none { it.startsWith("android.permission.") })
+        val expected = setOf("EXERCISE", "DISTANCE", "STEPS", "SPEED", "HEART_RATE", "ACTIVE_CALORIES_BURNED")
+            .map { "android.permission.health.READ_$it" }.toSet()
+        val bluetooth = setOf("android.permission.BLUETOOTH_CONNECT", "android.permission.BLUETOOTH")
+        val platform = declared.filter { it.startsWith("android.permission.") }.toSet()
+        assertTrue("Bluetooth Connect declared", "android.permission.BLUETOOTH_CONNECT" in platform)
+        assertEquals(expected, platform - bluetooth)
+        assertEquals(expected, dev.mifitrea.ui.importflow.workoutPermissions)
         scenario!!.onActivity { assertNull(shadowOf(it).lastRequestedPermission) }
     }
 

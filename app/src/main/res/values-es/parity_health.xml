@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parity_hub_title">Más vistas de salud</string>
+    <string name="parity_hub_summary">Resumen de salud y comparación de periodos</string>
+    <string name="parity_hub_load">Carga de entrenamiento</string>
+    <string name="parity_hub_vo2">VO₂ máx.</string>
+    <string name="parity_hub_weight">Peso, diferencia y menú</string>
+
+    <string name="parity_summary_title">Resumen de salud</string>
+    <string name="parity_period_7">7 días</string>
+    <string name="parity_period_30">30 días</string>
+    <string name="parity_summary_intro">Últimos %1$d días frente a los %2$d anteriores. Los promedios cuentan solo los días con registro.</string>
+    <string name="parity_summary_none">Aún no hay datos en ninguno de los dos periodos. No se estima nada.</string>
+    <string name="parity_summary_note">Un periodo sin datos se muestra como sin datos, nunca como cero. El peso es la última lectura de cada periodo.</string>
+    <string name="parity_metric_steps">Pasos por día</string>
+    <string name="parity_metric_minutes">Minutos activos por día</string>
+    <string name="parity_metric_sleep">Sueño por noche</string>
+    <string name="parity_metric_vitality">Puntos de vitalidad por día</string>
+    <string name="parity_metric_weight">Peso</string>
+    <string name="parity_metric_line">%1$s: %2$s, periodo anterior %3$s, %4$s</string>
+    <string name="parity_change_up">%1$d%% más</string>
+    <string name="parity_change_down">%1$d%% menos</string>
+    <string name="parity_change_same">sin cambios</string>
+    <string name="parity_change_na">sin comparación</string>
+    <string name="parity_fmt_minutes">%1$s min</string>
+    <string name="parity_fmt_kg">%1$s kg</string>
+
+    <string name="parity_load_title">Carga de entrenamiento</string>
+    <string name="parity_load_none">La pulsera aún no ha entregado carga de entrenamiento. No se estima a partir de los entrenamientos.</string>
+    <string name="parity_load_week">Carga de 7 días: %1$d</string>
+    <string name="parity_load_days">Días con registro: %1$d de 7</string>
+    <string name="parity_load_trend_up">Mayor que los 7 días anteriores (%1$d).</string>
+    <string name="parity_load_trend_down">Menor que los 7 días anteriores (%1$d).</string>
+    <string name="parity_load_trend_same">Igual que los 7 días anteriores (%1$d).</string>
+    <string name="parity_load_trend_none">No hay registro en los 7 días anteriores para comparar.</string>
+    <string name="parity_load_level_note">Los niveles de carga dependen de una escala del proveedor que no se conoce, así que no se asigna ningún nivel.</string>
+    <string name="parity_source">Fuente: %1$s</string>
+    <string name="parity_source_unknown">Fuente: no indicada</string>
+
+    <string name="parity_vo2_title">VO₂ máx.</string>
+    <string name="parity_vo2_none">Aún no hay ninguna lectura de VO₂ máx. No se estima.</string>
+    <string name="parity_vo2_week">Vista semanal</string>
+    <string name="parity_vo2_month">Vista mensual</string>
+    <string name="parity_vo2_latest">%1$s ml/kg/min el %2$s</string>
+    <string name="parity_vo2_change">Cambio respecto al periodo anterior: %1$s ml/kg/min</string>
+    <string name="parity_vo2_change_na">No hay lectura en el periodo anterior para comparar.</string>
+    <string name="parity_vo2_few">Hacen falta al menos dos lecturas en el periodo para dibujar la gráfica.</string>
+    <string name="parity_vo2_scale_note">La escala de referencia depende de la edad y el sexo, que esta app no tiene. No se muestra ninguna valoración.</string>
+
+    <string name="parity_weight_title">Peso</string>
+    <string name="parity_unit_kg">kg</string>
+    <string name="parity_unit_lb">lb</string>
+    <string name="parity_weight_source">Fuente: %1$s</string>
+    <string name="parity_weight_delta">%1$s desde la lectura anterior</string>
+    <string name="parity_weight_bmi_missing">IMC: no disponible en esta lectura</string>
+    <string name="parity_weight_suggested">Peso sugerido: %1$s</string>
+    <string name="parity_weight_suggested_missing">Peso sugerido: no disponible. Requiere una lectura de composición corporal.</string>
+    <string name="parity_weight_all">Todos los datos</string>
+    <string name="parity_weight_row">%1$s · %2$s · %3$s</string>
+    <string name="parity_weight_add">Añadir datos</string>
+    <string name="parity_weight_add_note">Las entradas manuales se guardan en la pestaña Báscula. En esta página no se guarda nada.</string>
+
+    <string name="parity_sleep_eff_title">Eficiencia del sueño</string>
+    <string name="parity_sleep_eff_none">Ninguna noche tiene tiempo en cama, así que no se puede calcular la eficiencia.</string>
+    <string name="parity_sleep_eff_avg">Media de %1$d noches: %2$d%% dormido en la cama</string>
+    <string name="parity_sleep_eff_line">%1$s: %2$d%% dormido, %3$d despertares</string>
+    <string name="parity_sleep_latency_na">Tiempo para conciliar el sueño: la pulsera no lo ha entregado.</string>
+    <string name="parity_sleep_eff_note">La eficiencia es el tiempo dormido sobre el tiempo en cama, calculada aquí con las fases registradas.</string>
+
+    <string name="parity_zones_title">Zonas cardiacas y reposo</string>
+    <string name="parity_zones_no_points">No hay lecturas de pulso del último día.</string>
+    <string name="parity_zones_resting">Lectura más baja del día: %1$d lpm. La pulsera calcula el pulso en reposo exacto.</string>
+    <string name="parity_zones_max_none">No hay frecuencia máxima configurada, así que no se estiman las zonas.</string>
+    <string name="parity_zones_set">Establecer frecuencia máxima</string>
+    <string name="parity_zones_max">Frecuencia máxima (elegida por ti y válida solo mientras esta página está abierta): %1$d lpm</string>
+    <string name="parity_zones_less">Reducir la frecuencia máxima en 5</string>
+    <string name="parity_zones_more">Aumentar la frecuencia máxima en 5</string>
+    <string name="parity_zone_below">Por debajo de la zona 1 (menos del 50%% del máximo): %1$s</string>
+    <string name="parity_zone_line">Zona %1$d (%2$d–%3$d%% del máximo): %4$s</string>
+    <string name="parity_zones_note">El tiempo se asigna entre lecturas, con un máximo de 5 minutos cada una, así que es aproximado.</string>
+</resources>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="faces_title">Watch faces</string>
+    <string name="faces_back">← Back</string>
+    <string name="faces_local_note">Local mode. These faces are drawn and stored on this phone only. Nothing is sent to the band and nothing is applied to it, so the band keeps the face it already has.</string>
+    <string name="faces_save_failed">The change could not be saved. Nothing was modified.</string>
+    <string name="faces_library_full">Your library is full. Delete a face to save another.</string>
+    <string name="faces_preview_description">%1$s. Preview at %2$s. Complication values are examples.</string>
+
+    <string name="faces_active_title">Active preview</string>
+    <string name="faces_active_none">No active preview yet. Save a face and it will be shown here.</string>
+    <string name="faces_active_caption">Shown only in this app, with the current time. It is not on the band.</string>
+    <string name="faces_return">Back to the previous preview: %1$s</string>
+    <string name="faces_return_none">No previous preview</string>
+
+    <string name="faces_tab_catalog">Catalog</string>
+    <string name="faces_tab_library">My faces (%1$d)</string>
+    <string name="faces_search">Search faces</string>
+    <string name="faces_category_all">All</string>
+    <string name="faces_category_digital">Digital</string>
+    <string name="faces_category_analog">Analog</string>
+    <string name="faces_category_sport">Sport</string>
+    <string name="faces_filter_favorites">Favorites</string>
+    <string name="faces_no_match">No faces match the search and filters.</string>
+    <plurals name="faces_result_count">
+        <item quantity="one">%1$d face</item>
+        <item quantity="other">%1$d faces</item>
+    </plurals>
+    <string name="faces_customize">Customize</string>
+
+    <string name="faces_design_aurora">Aurora</string>
+    <string name="faces_design_aurora_text">Large stacked digits over soft ribbons of color.</string>
+    <string name="faces_design_pulse">Pulse</string>
+    <string name="faces_design_pulse_text">Bold digits, a heartbeat line and three complications.</string>
+    <string name="faces_design_mono">Mono</string>
+    <string name="faces_design_mono_text">Light, quiet digits and almost nothing else.</string>
+    <string name="faces_design_orbit">Orbit</string>
+    <string name="faces_design_orbit_text">Analog hands that travel on concentric rings.</string>
+    <string name="faces_design_grid">Grid</string>
+    <string name="faces_design_grid_text">Analog dial with sharp ticks and a thin second hand.</string>
+    <string name="faces_design_tide">Tide</string>
+    <string name="faces_design_tide_text">Digits over water that rises as the day goes by.</string>
+
+    <string name="faces_library_empty">You have not saved any face yet. Choose a design in the catalog, customize it and save it here.</string>
+    <string name="faces_saved_from">%1$s · %2$s</string>
+    <string name="faces_is_active">Active preview</string>
+    <string name="faces_favorite_on">Favorite</string>
+    <string name="faces_favorite_off">Mark as favorite</string>
+    <string name="faces_preview">Preview</string>
+    <string name="faces_edit">Edit</string>
+    <string name="faces_delete">Delete</string>
+    <string name="faces_delete_title">Delete this face?</string>
+    <string name="faces_delete_text">%1$s will be removed from this phone. This cannot be undone.</string>
+    <string name="faces_delete_confirm">Delete</string>
+    <string name="faces_cancel">Cancel</string>
+
+    <string name="faces_editor_title">Customize %1$s</string>
+    <string name="faces_editor_caption">The clock shows your real time. Complication values other than the date are examples, not readings from the band.</string>
+    <string name="faces_name">Name (optional)</string>
+    <string name="faces_name_hint">Up to %1$d characters</string>
+    <string name="faces_accent">Accent color</string>
+    <string name="faces_backdrop">Background</string>
+    <string name="faces_complications">Complications</string>
+    <string name="faces_complications_hint">Tap a slot to switch to the next option.</string>
+    <string name="faces_slot">Slot %1$d: %2$s</string>
+    <string name="faces_reset">Restore the design colors and complications</string>
+    <string name="faces_save_new">Save to my faces</string>
+    <string name="faces_save_changes">Save changes</string>
+
+    <string name="faces_color_teal">Teal</string>
+    <string name="faces_color_mint">Mint</string>
+    <string name="faces_color_sky">Sky blue</string>
+    <string name="faces_color_violet">Violet</string>
+    <string name="faces_color_pink">Pink</string>
+    <string name="faces_color_coral">Coral</string>
+    <string name="faces_color_amber">Amber</string>
+    <string name="faces_color_lime">Lime</string>
+    <string name="faces_backdrop_black">Black</string>
+    <string name="faces_backdrop_graphite">Graphite</string>
+    <string name="faces_backdrop_navy">Navy</string>
+
+    <string name="faces_comp_none">Empty</string>
+    <string name="faces_comp_steps">Steps</string>
+    <string name="faces_comp_heart">Heart rate</string>
+    <string name="faces_comp_battery">Battery</string>
+    <string name="faces_comp_calories">Calories</string>
+    <string name="faces_comp_date">Date</string>
+    <string name="faces_sample_steps">8,432</string>
+    <string name="faces_sample_heart">72</string>
+    <string name="faces_sample_battery" formatted="false">80%</string>
+    <string name="faces_sample_calories">312 kcal</string>
+</resources>

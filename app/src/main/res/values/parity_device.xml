@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parity_pending_prefix">Pending: %1$s</string>
+    <string name="parity_notif_title">Apps that notify</string>
+    <string name="parity_notif_apps">Choose apps allowed to notify</string>
+    <string name="parity_notif_apps_reason">the list is read from this phone when notifications can be sent to the band. Sending is not available yet, so nothing is chosen.</string>
+    <string name="parity_apps_title">Band apps</string>
+    <string name="parity_apps_send_alarms">Send alarms to the band</string>
+    <string name="parity_apps_send_alarms_reason">alarms are kept on this phone only. Sending them needs the band link, which is not available yet.</string>
+    <string name="parity_apps_reorder">Reorder the band apps</string>
+    <string name="parity_apps_reorder_reason">the order is written to the band, which this app cannot do yet.</string>
+    <string name="parity_apps_music">Control music from the band</string>
+    <string name="parity_apps_music_reason">it needs the band link and access to the phone media session. Not available yet.</string>
+    <string name="parity_system_title">Find the band</string>
+    <string name="parity_system_find">Find my band</string>
+    <string name="parity_system_find_reason">it would make the band vibrate and needs the band link. Nothing is sent.</string>
+    <string name="parity_more_title">Versions and help</string>
+    <string name="parity_more_app_version">MiFitREA version</string>
+    <string name="parity_more_band_version">Band software version</string>
+    <string name="parity_more_help">Help for the band stays in Mi Fitness. MiFitREA has no account and no online help.</string>
+    <string name="parity_security_title">Security</string>
+    <string name="parity_security_lock">Band lock and connection protection</string>
+    <string name="parity_security_lock_reason">these depend on the band and its pairing. MiFitREA does not change them.</string>
+    <string name="parity_pairing_title">Pairing</string>
+    <string name="parity_unlink">Unlink band</string>
+    <string name="parity_unlink_reason">unlinking would change the pairing, which MiFitREA never touches. This button does nothing. Unlink from Mi Fitness if you need to.</string>
+    <string name="parity_more_unknown">Unknown version</string>
+    <string name="parity_more_band_not_read">Not read from the band yet</string>
+</resources>

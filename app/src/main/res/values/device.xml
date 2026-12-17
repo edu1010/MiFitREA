@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_title">Device</string>
+    <string name="device_sync">Sync</string>
+    <string name="device_faces">Watch faces</string>
+    <string name="device_workouts">Workouts</string>
+    <string name="device_preferences">Preferences</string>
+    <string name="device_local_note">Preferences are saved only on this phone. They are not sent to the band yet, and MiFitREA does not change anything on it.</string>
+    <string name="device_section_note">Pending: these choices are saved on this phone only and are not applied to the band.</string>
+    <string name="device_save_failed">The change could not be saved. The previous value was kept.</string>
+    <string name="device_back">← Back</string>
+
+    <string name="device_notifications">Notifications and calls</string>
+    <string name="device_notifications_summary">Calls and app alerts</string>
+    <string name="device_notify_calls">Call alerts</string>
+    <string name="device_notify_apps">App notifications</string>
+
+    <string name="device_sensors">Sensors</string>
+    <string name="device_sensors_summary">Heart rate, blood oxygen and stress</string>
+    <string name="device_sensor_heart_rate">All-day heart rate</string>
+    <string name="device_sensor_spo2">Blood oxygen</string>
+    <string name="device_sensor_stress">Stress</string>
+
+    <string name="device_alarms">Alarms</string>
+    <string name="device_alarms_summary">Two alarm times</string>
+    <string name="device_alarm_1">Alarm 1</string>
+    <string name="device_alarm_2">Alarm 2</string>
+    <string name="device_time_label">%1$s time: %2$s</string>
+    <string name="device_hour_less">%1$s: one hour earlier</string>
+    <string name="device_hour_more">%1$s: one hour later</string>
+    <string name="device_minute_less">%1$s: five minutes earlier</string>
+    <string name="device_minute_more">%1$s: five minutes later</string>
+    <string name="device_hour_less_button">−1 h</string>
+    <string name="device_hour_more_button">+1 h</string>
+    <string name="device_minute_less_button">−5 min</string>
+    <string name="device_minute_more_button">+5 min</string>
+
+    <string name="device_health">Fitness and health</string>
+    <string name="device_health_summary">Sleep, automatic pause and statistics</string>
+    <string name="device_health_sleep">Sleep tracking</string>
+    <string name="device_health_auto_pause">Automatic pause</string>
+    <string name="device_health_statistics">Daily statistics</string>
+    <string name="device_health_vitality">Vitality</string>
+
+    <string name="device_apps">Apps on the band</string>
+    <string name="device_apps_summary">Music, alarm, tasks, weather and world clock</string>
+    <string name="device_app_music">Music</string>
+    <string name="device_app_alarm">Alarm</string>
+    <string name="device_app_tasks">Tasks</string>
+    <string name="device_app_weather">Weather</string>
+    <string name="device_app_world_clock">World clock</string>
+
+    <string name="device_system">System</string>
+    <string name="device_system_summary">Connection protection and vibration</string>
+    <string name="device_system_protection">Connection protection</string>
+    <string name="device_system_vibration">Vibration</string>
+    <string name="device_system_vibration_level">Vibration strength</string>
+    <string name="device_level_low">Low</string>
+    <string name="device_level_medium">Medium</string>
+    <string name="device_level_high">High</string>
+
+    <string name="device_about">More</string>
+    <string name="device_about_summary">Model, firmware and pairing</string>
+    <string name="device_about_model">Model</string>
+    <string name="device_about_firmware">Firmware</string>
+    <string name="device_about_battery">Battery</string>
+    <string name="device_about_charge">Last charge</string>
+    <string name="device_about_sync">Last sync</string>
+    <string name="device_about_not_read">Not read yet</string>
+    <string name="device_about_not_available">Not available</string>
+    <string name="device_about_note">Pairing, help and firmware updates stay in Mi Fitness. MiFitREA does not change the pairing. Battery can be read from the status card when the band is connected.</string>
+</resources>

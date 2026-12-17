@@ -4,7 +4,7 @@ MiFitREA is an independent Android project that aims to bring the **Xiaomi Smart
 
 Today, you might check a walk in Mi Fitness and your latest weigh-in in Xiaomi Home. We're building a shared **Health** view so you can compare your weight and activity over the same weeks, then tap any entry to see when it was recorded and which device supplied it.
 
-> **Current status — workout demo.** You can explore two simulated workouts in English or Spanish. The app does not yet read real health data, pair with either device, or send data to other apps.
+> **Current status — Bluetooth connection check and manual workout import.** MiFitREA can check the link to a paired Smart Band 10. On Android 14 or newer, you can review and save workouts that Mi Fitness shares with Health Connect. Direct workout downloads remain under investigation. A separate demo uses two simulated workouts.
 
 ## What we're building
 
@@ -22,7 +22,21 @@ Our long-term goal is to let you use both devices without relying on Mi Fitness 
 
 We're starting with the Smart Band 10. The first milestone is complete when you can finish a workout, sync it directly over Bluetooth, reopen the app offline, and see the session exactly once after a second sync.
 
-During development, we want to preserve existing pairings with Mi Fitness and Xiaomi Home. We're also building an optional Health Connect importer for workouts that Mi Fitness has already shared. That path still depends on Mi Fitness. Direct sync on the original firmware remains unverified.
+## Check the band without Mi Fitness
+
+Open **Sync** and, when prompted, tap **Check connection**. Android 12 and newer require Nearby devices access. This panel works independently of the Mi Fitness app and Health Connect. It checks paired devices by name and shows an active link only when Android reports one. A name match alone cannot verify identity. The check never scans or changes the pairing.
+
+With an active connection, **Read battery and services** checks for an existing Bluetooth Low Energy link before opening a temporary GATT client. It looks for the standard heart rate and fitness machine services and reads battery level if the band offers it. It makes no writes and subscribes to no notifications. A classic Bluetooth connection alone is insufficient for this check.
+
+The experimental workout decoders accept reassembled sport records and reports. They have been tested with synthetic data. They are separate from the connection check and cannot request a workout or authenticate a new session.
+
+## Import from Mi Fitness
+
+1. Tap **Sync**. If the band has new workouts, choose **Open Mi Fitness**, sync in the Device tab, then return to MiFitREA.
+2. Tap **Read the last 7 days**. Allow Exercise access in Health Connect. Heart rate, steps, distance, speed and active calories are optional.
+3. Review the sessions, select the ones you want and confirm. Close the results to see your history. Repeating an import matches existing records by source and record ID.
+
+An empty preview means MiFitREA found no eligible records in the window. Check whether Mi Fitness shares workouts with Health Connect. This flow cannot force an export or verify which band recorded a session. It reads no routes and runs only on request. After a real import, the history hides demo sessions to keep them out of totals.
 
 ## Try the demo
 
@@ -33,7 +47,7 @@ During development, we want to preserve existing pairings with Mi Fitness and Xi
 
 ## Privacy
 
-MiFitREA is designed for one person per installation. The demo stores workouts locally in Room. The [Android manifest](app/src/main/AndroidManifest.xml) excludes Internet and network state permissions and disables automatic backups. Uninstalling the app can erase your local history.
+MiFitREA is designed for one person per installation. The app stores confirmed workouts locally in Room. The [Android manifest](app/src/main/AndroidManifest.xml) excludes Internet and network state permissions and disables automatic backups. MiFitREA only requests read access to Health Connect. Revoking access or removing an original record does not delete saved copies. Clearing app storage or uninstalling MiFitREA removes local history. Mi Fitness manages its own data and network settings separately.
 
 Sharing will be off by default. If you choose to export data, the receiving app may keep a copy or sync it to its own cloud service.
 

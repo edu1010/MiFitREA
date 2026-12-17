@@ -44,6 +44,7 @@ import dev.mifitrea.domain.Completeness
 import dev.mifitrea.domain.SessionKey
 import dev.mifitrea.domain.Sport
 import dev.mifitrea.domain.SyncReport
+import dev.mifitrea.domain.Provenance
 import dev.mifitrea.domain.SyncStatus
 import dev.mifitrea.domain.WorkoutSession
 import java.time.Instant
@@ -69,9 +70,12 @@ fun WorkoutsScreen(
     historyUnavailable: Boolean = false,
     readingHistory: Boolean = false,
     onRetryRead: (() -> Unit)? = null,
+    onSync: (() -> Unit)? = null,
 ) {
     var openSource by rememberSaveable { mutableStateOf<String?>(null) }
-    var openId by rememberSaveable { mutableStateOf<String?>(null) }
+    var demoId by rememberSaveable { mutableStateOf<String?>(null) }
+    var realId by remember { mutableStateOf<String?>(null) }
+    val openId = realId ?: demoId
     var filterName by rememberSaveable { mutableStateOf<String?>(null) }
     // "2026-11", or null for all months.
     var monthText by rememberSaveable { mutableStateOf<String?>(null) }
@@ -82,7 +86,8 @@ fun WorkoutsScreen(
     val open = sessions.firstOrNull { it.key == openKey }
     val close = {
         openSource = null
-        openId = null
+        realId = null
+        demoId = null
     }
     BackHandler(enabled = open != null, onBack = close)
 
@@ -110,6 +115,15 @@ fun WorkoutsScreen(
                             TextButton(onClick = close) {
                                 Text(stringResource(R.string.workout_back))
                             }
+                        }
+                    },
+                    actions = {
+                        if (open == null && onSync != null) {
+                            Button(
+                                onClick = onSync,
+                                enabled = !syncing && !readingHistory,
+                                modifier = Modifier.padding(end = 12.dp),
+                            ) { Text(stringResource(R.string.sync_start)) }
                         }
                     },
                 )
@@ -152,7 +166,8 @@ fun WorkoutsScreen(
         }
         val openSession: (WorkoutSession) -> Unit = {
             openSource = it.key.sourceId
-            openId = it.key.externalId
+            if (it.source.provenance == Provenance.DEMO) demoId = it.key.externalId
+            else realId = it.key.externalId
         }
 
         // A first load puts the latest workout on top, wherever the list was.
@@ -213,7 +228,7 @@ fun WorkoutsScreen(
                         SessionCard(history.first(), featured = true, showDate = true, openSession)
                     }
                 }
-                item(key = "status") { statusCard() }
+                if (demoMark(history) != null) item(key = "status") { statusCard() }
                 item(key = "history") {
                     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         SectionTitle(stringResource(R.string.workout_history))

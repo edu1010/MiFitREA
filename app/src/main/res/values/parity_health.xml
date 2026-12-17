@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parity_hub_title">More health views</string>
+    <string name="parity_hub_summary">Health summary and period comparison</string>
+    <string name="parity_hub_load">Training load</string>
+    <string name="parity_hub_vo2">VO₂ max</string>
+    <string name="parity_hub_weight">Weight, difference and menu</string>
+
+    <string name="parity_summary_title">Health summary</string>
+    <string name="parity_period_7">7 days</string>
+    <string name="parity_period_30">30 days</string>
+    <string name="parity_summary_intro">Last %1$d days against the %2$d before. Averages count only the days that have a record.</string>
+    <string name="parity_summary_none">There is no data in either period yet. Nothing is estimated.</string>
+    <string name="parity_summary_note">A missing period is shown as no data, never as zero. Weight is the last reading of each period.</string>
+    <string name="parity_metric_steps">Steps per day</string>
+    <string name="parity_metric_minutes">Active minutes per day</string>
+    <string name="parity_metric_sleep">Sleep per night</string>
+    <string name="parity_metric_vitality">Vitality points per day</string>
+    <string name="parity_metric_weight">Weight</string>
+    <string name="parity_metric_line">%1$s: %2$s, previous period %3$s, %4$s</string>
+    <string name="parity_change_up">%1$d%% more</string>
+    <string name="parity_change_down">%1$d%% less</string>
+    <string name="parity_change_same">no change</string>
+    <string name="parity_change_na">no comparison</string>
+    <string name="parity_fmt_minutes">%1$s min</string>
+    <string name="parity_fmt_kg">%1$s kg</string>
+
+    <string name="parity_load_title">Training load</string>
+    <string name="parity_load_none">The band has not delivered training load yet. It is not estimated from workouts.</string>
+    <string name="parity_load_week">7-day load: %1$d</string>
+    <string name="parity_load_days">Days with a record: %1$d of 7</string>
+    <string name="parity_load_trend_up">Higher than the previous 7 days (%1$d).</string>
+    <string name="parity_load_trend_down">Lower than the previous 7 days (%1$d).</string>
+    <string name="parity_load_trend_same">Same as the previous 7 days (%1$d).</string>
+    <string name="parity_load_trend_none">No record in the previous 7 days to compare.</string>
+    <string name="parity_load_level_note">Load levels depend on a provider scale that is not known, so no level is assigned.</string>
+    <string name="parity_source">Source: %1$s</string>
+    <string name="parity_source_unknown">Source: not stated</string>
+
+    <string name="parity_vo2_title">VO₂ max</string>
+    <string name="parity_vo2_none">There is no VO₂ max reading yet. It is not estimated.</string>
+    <string name="parity_vo2_week">Weekly view</string>
+    <string name="parity_vo2_month">Monthly view</string>
+    <string name="parity_vo2_latest">%1$s ml/kg/min on %2$s</string>
+    <string name="parity_vo2_change">Change against the previous period: %1$s ml/kg/min</string>
+    <string name="parity_vo2_change_na">There is no reading in the previous period to compare.</string>
+    <string name="parity_vo2_few">At least two readings in the period are needed for a chart.</string>
+    <string name="parity_vo2_scale_note">The reference scale depends on age and sex, which this app does not hold. No rating is shown.</string>
+
+    <string name="parity_weight_title">Weight</string>
+    <string name="parity_unit_kg">kg</string>
+    <string name="parity_unit_lb">lb</string>
+    <string name="parity_weight_source">Source: %1$s</string>
+    <string name="parity_weight_delta">%1$s since the previous reading</string>
+    <string name="parity_weight_bmi_missing">BMI: not available for this reading</string>
+    <string name="parity_weight_suggested">Suggested weight: %1$s</string>
+    <string name="parity_weight_suggested_missing">Suggested weight: not available. It needs a body composition reading.</string>
+    <string name="parity_weight_all">All data</string>
+    <string name="parity_weight_row">%1$s · %2$s · %3$s</string>
+    <string name="parity_weight_add">Add data</string>
+    <string name="parity_weight_add_note">Manual entries are saved in the Scale tab. Nothing is saved on this page.</string>
+
+    <string name="parity_sleep_eff_title">Sleep efficiency</string>
+    <string name="parity_sleep_eff_none">No night has a time in bed, so efficiency cannot be calculated.</string>
+    <string name="parity_sleep_eff_avg">Average of %1$d nights: %2$d%% asleep while in bed</string>
+    <string name="parity_sleep_eff_line">%1$s: %2$d%% asleep, %3$d awakenings</string>
+    <string name="parity_sleep_latency_na">Time to fall asleep: the band has not provided it.</string>
+    <string name="parity_sleep_eff_note">Efficiency is the time asleep over the time in bed, calculated here from the recorded stages.</string>
+
+    <string name="parity_zones_title">Heart rate zones and resting</string>
+    <string name="parity_zones_no_points">There are no heart rate readings for the latest day.</string>
+    <string name="parity_zones_resting">Lowest reading of the day: %1$d bpm. The exact resting rate is calculated by the band.</string>
+    <string name="parity_zones_max_none">No maximum heart rate is set, so zones are not estimated.</string>
+    <string name="parity_zones_set">Set maximum heart rate</string>
+    <string name="parity_zones_max">Maximum heart rate (chosen by you, kept only while this page is open): %1$d bpm</string>
+    <string name="parity_zones_less">Decrease maximum heart rate by 5</string>
+    <string name="parity_zones_more">Increase maximum heart rate by 5</string>
+    <string name="parity_zone_below">Below zone 1 (under 50%% of the maximum): %1$s</string>
+    <string name="parity_zone_line">Zone %1$d (%2$d–%3$d%% of the maximum): %4$s</string>
+    <string name="parity_zones_note">Time is assigned between readings, at most 5 minutes each, so it is approximate.</string>
+</resources>

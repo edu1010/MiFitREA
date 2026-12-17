@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_title">Dispositivo</string>
+    <string name="device_sync">Sincronizar</string>
+    <string name="device_faces">Esferas</string>
+    <string name="device_workouts">Entrenamientos</string>
+    <string name="device_preferences">Preferencias</string>
+    <string name="device_local_note">Las preferencias se guardan solo en este teléfono. Todavía no se envían a la pulsera y MiFitREA no cambia nada en ella.</string>
+    <string name="device_section_note">Pendiente: estas opciones se guardan solo en este teléfono y no se aplican a la pulsera.</string>
+    <string name="device_save_failed">No se pudo guardar el cambio. Se conserva el valor anterior.</string>
+    <string name="device_back">← Volver</string>
+
+    <string name="device_notifications">Notificaciones y llamadas</string>
+    <string name="device_notifications_summary">Llamadas y avisos de aplicaciones</string>
+    <string name="device_notify_calls">Avisos de llamadas</string>
+    <string name="device_notify_apps">Notificaciones de aplicaciones</string>
+
+    <string name="device_sensors">Sensores</string>
+    <string name="device_sensors_summary">Frecuencia cardiaca, oxígeno en sangre y estrés</string>
+    <string name="device_sensor_heart_rate">Frecuencia cardiaca todo el día</string>
+    <string name="device_sensor_spo2">Oxígeno en sangre</string>
+    <string name="device_sensor_stress">Estrés</string>
+
+    <string name="device_alarms">Alarmas</string>
+    <string name="device_alarms_summary">Dos horas de alarma</string>
+    <string name="device_alarm_1">Alarma 1</string>
+    <string name="device_alarm_2">Alarma 2</string>
+    <string name="device_time_label">%1$s, hora: %2$s</string>
+    <string name="device_hour_less">%1$s: una hora antes</string>
+    <string name="device_hour_more">%1$s: una hora después</string>
+    <string name="device_minute_less">%1$s: cinco minutos antes</string>
+    <string name="device_minute_more">%1$s: cinco minutos después</string>
+    <string name="device_hour_less_button">−1 h</string>
+    <string name="device_hour_more_button">+1 h</string>
+    <string name="device_minute_less_button">−5 min</string>
+    <string name="device_minute_more_button">+5 min</string>
+
+    <string name="device_health">Fitness y salud</string>
+    <string name="device_health_summary">Sueño, pausa automática y estadísticas</string>
+    <string name="device_health_sleep">Seguimiento del sueño</string>
+    <string name="device_health_auto_pause">Pausa automática</string>
+    <string name="device_health_statistics">Estadísticas diarias</string>
+    <string name="device_health_vitality">Vitalidad</string>
+
+    <string name="device_apps">Aplicaciones de la pulsera</string>
+    <string name="device_apps_summary">Música, alarma, tareas, tiempo y reloj mundial</string>
+    <string name="device_app_music">Música</string>
+    <string name="device_app_alarm">Alarma</string>
+    <string name="device_app_tasks">Tareas</string>
+    <string name="device_app_weather">Tiempo</string>
+    <string name="device_app_world_clock">Reloj mundial</string>
+
+    <string name="device_system">Sistema</string>
+    <string name="device_system_summary">Protección de conexión y vibración</string>
+    <string name="device_system_protection">Protección de conexión</string>
+    <string name="device_system_vibration">Vibración</string>
+    <string name="device_system_vibration_level">Intensidad de la vibración</string>
+    <string name="device_level_low">Baja</string>
+    <string name="device_level_medium">Media</string>
+    <string name="device_level_high">Alta</string>
+
+    <string name="device_about">Más</string>
+    <string name="device_about_summary">Modelo, firmware y vinculación</string>
+    <string name="device_about_model">Modelo</string>
+    <string name="device_about_firmware">Firmware</string>
+    <string name="device_about_battery">Batería</string>
+    <string name="device_about_charge">Última carga</string>
+    <string name="device_about_sync">Última sincronización</string>
+    <string name="device_about_not_read">Sin leer</string>
+    <string name="device_about_not_available">No disponible</string>
+    <string name="device_about_note">La vinculación, la ayuda y las actualizaciones de firmware siguen en Mi Fitness. MiFitREA no cambia la vinculación. La batería se puede leer desde la tarjeta de estado cuando la pulsera está conectada.</string>
+</resources>

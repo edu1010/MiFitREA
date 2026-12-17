@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_health">Salud</string>
+    <string name="nav_training">Entreno</string>
+    <string name="nav_band">Band 10</string>
+    <string name="nav_scale">S400</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="home_scale_save_error">No se guardó la pesada. Comprueba los datos y vuelve a intentarlo.</string>
+    <string name="home_retry">No se pudo leer el historial. Reintentar</string>
+    <string name="home_connections">Conexiones y privacidad</string>
+    <string name="home_connections_body">Consulta la conexión de la pulsera o importa entrenamientos desde Health Connect. Las conexiones con Strava, Google Fit, Suunto y Zepp Life no están activas.</string>
+    <string name="home_permissions">Permisos de la aplicación</string>
+    <string name="home_language">Idioma</string>
+    <string name="home_auto">Sistema</string>
+    <string name="home_es">Español</string>
+    <string name="home_en">English</string>
+    <string name="home_export">Informe local</string>
+    <string name="home_preview">Entrenamientos · %1$d\nPesadas · %2$d</string>
+    <string name="home_export_body">El archivo JSON incluye los resúmenes deportivos y las mediciones de salud guardadas, con fechas y origen. Excluye rutas, identificadores y demos. Elige una carpeta del teléfono para mantenerlo en local.</string>
+    <string name="home_save">Guardar informe JSON</string>
+    <string name="home_saved">Informe guardado</string>
+    <string name="home_exporting">Guardando…</string>
+    <string name="home_error">No se pudo completar la operación.</string>
+</resources>

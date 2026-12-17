@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_flow_title">Import from Mi Fitness</string>
+    <string name="import_flow_origin">Review workouts Mi Fitness has shared with Health Connect over the last 7 days.</string>
+    <string name="import_flow_no_bluetooth">If a workout is missing, open Mi Fitness, tap Device → Sync, then return here.</string>
+    <string name="import_flow_permissions">When you tap Read, allow access to Exercise. Distance, steps, active calories, heart rate and speed are optional.</string>
+    <string name="import_flow_routes">Routes and their coordinates are excluded.</string>
+    <string name="import_flow_privacy">Only workouts you select and confirm are saved on this phone.</string>
+    <string name="import_flow_read">Read the last 7 days</string>
+    <string name="import_flow_close">Close</string>
+    <string name="import_flow_cancel">Cancel</string>
+    <string name="import_flow_back">Back to the start</string>
+
+    <string name="import_flow_reading_title">Reading</string>
+    <string name="import_flow_reading">Looking in Health Connect. Nothing is being saved.</string>
+
+    <string name="import_flow_unavailable_title">Import not available</string>
+    <string name="import_flow_unavailable">Health Connect cannot be read in this installation or on this phone. Nothing was read or saved.</string>
+    <string name="import_flow_permission_title">Permission missing</string>
+    <string name="import_flow_permission">Nothing was read because Exercise access is missing. Return to the start and open Health Connect settings to review access.</string>
+    <string name="import_flow_revoked_title">Permission withdrawn</string>
+    <string name="import_flow_revoked">A permission was withdrawn during the read. What had been read was discarded and nothing was saved.</string>
+    <string name="import_flow_read_failed_title">Could not read</string>
+    <string name="import_flow_read_failed">The read from Health Connect failed. Nothing was saved. You can go back and try again.</string>
+    <string name="import_flow_save_failed_title">Could not save</string>
+    <string name="import_flow_save_failed">The import could not be saved and nothing was changed. Go back and read again to retry.</string>
+
+    <string name="import_flow_done_title">Import finished</string>
+    <string name="import_flow_done">The chosen workouts are stored on this phone.</string>
+    <string name="import_flow_unchanged_title">No changes</string>
+    <string name="import_flow_unchanged">There was nothing new to add or update among the chosen workouts.</string>
+    <string name="import_flow_conflicts_title">Finished with conflicts</string>
+    <string name="import_flow_conflicts">The import was processed, but some workouts may match records from another source. None of those was marked as a duplicate.</string>
+    <string name="import_flow_partial_title">Partial import</string>
+    <string name="import_flow_partial">Some workouts were added or updated, but the import is not complete.</string>
+    <string name="import_flow_partial_unwritten">Nothing new was added or updated, and the import is not complete.</string>
+    <string name="import_flow_nothing_title">Nothing selected</string>
+    <string name="import_flow_nothing">Nothing was saved.</string>
+    <string name="import_flow_refused_title">Import refused</string>
+    <string name="import_flow_refused">The chosen workouts did not pass the checks. Nothing was saved.</string>
+    <string name="import_flow_refused_mixed">The read mixes records from several apps.</string>
+    <string name="import_flow_refused_origin">The source of the records is not Mi Fitness.</string>
+
+    <string name="import_flow_count_created">Added: %1$d</string>
+    <string name="import_flow_count_updated">Updated: %1$d</string>
+    <string name="import_flow_count_unchanged">Already stored, unchanged: %1$d</string>
+    <string name="import_flow_count_stale">Older than the stored version, ignored: %1$d</string>
+    <string name="import_flow_count_retained">Kept values from an earlier read: %1$d</string>
+    <string name="import_flow_count_duplicates">Linked as duplicates of another source: %1$d</string>
+    <string name="import_flow_count_conflicts">Conflicts with another source: %1$d</string>
+    <string name="import_flow_count_unselected">Not selected: %1$d</string>
+    <string name="import_flow_count_rejected">Invalid records rejected during the read: %1$d</string>
+    <string name="import_flow_count_skipped">Records from other apps skipped: %1$d</string>
+    <string name="import_flow_key_not_in_batch">Not saved, not part of this review: %1$d</string>
+    <string name="import_flow_key_not_imported">Not saved, not an imported record: %1$d</string>
+    <string name="import_flow_key_duplicate">Not saved, already marked as a duplicate: %1$d</string>
+    <string name="import_flow_key_source">Not saved, the source does not match: %1$d</string>
+    <string name="import_flow_key_route">Not saved, contains a route: %1$d</string>
+    <string name="import_flow_key_invalid">Not saved, invalid data: %1$d</string>
+    <string name="import_flow_incomplete">Some stored workouts have incomplete data.</string>
+    <string name="import_flow_mark_unreadable">The record of import progress could not be read, so it was not advanced.</string>
+    <string name="sync_start">Sync</string>
+    <string name="sync_open_mi">Open Mi Fitness</string>
+    <string name="sync_access">Health Connect settings</string>
+    <string name="sync_open_failed">Could not open the app on this phone.</string>
+    <string name="sync_policy_title">MiFitREA and your health data</string>
+    <string name="sync_policy_body">When you tap Read, MiFitREA checks Health Connect for Mi Fitness workouts from the last 7 days. Exercise access is required to list sessions. With your permission, distance, steps, speed, heart rate and active calories are included in workout details and history. MiFitREA does not read routes or write to Health Connect.\n\nCancelling discards the preview. Confirmed workouts stay in a private database on this phone. MiFitREA has no Internet access or backups. Mi Fitness manages its own data separately.\n\nYou can revoke access in Health Connect. Saved copies remain until you clear MiFitREA app data or uninstall the app.</string>
+</resources>

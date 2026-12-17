@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parity_pending_prefix">Pendiente: %1$s</string>
+    <string name="parity_notif_title">Aplicaciones que notifican</string>
+    <string name="parity_notif_apps">Elegir las aplicaciones con permiso de aviso</string>
+    <string name="parity_notif_apps_reason">la lista se lee de este teléfono cuando se puedan enviar avisos a la pulsera. El envío aún no está disponible, así que no se elige nada.</string>
+    <string name="parity_apps_title">Aplicaciones de la pulsera</string>
+    <string name="parity_apps_send_alarms">Enviar las alarmas a la pulsera</string>
+    <string name="parity_apps_send_alarms_reason">las alarmas se guardan solo en este teléfono. Enviarlas necesita el enlace con la pulsera, que aún no está disponible.</string>
+    <string name="parity_apps_reorder">Ordenar las aplicaciones de la pulsera</string>
+    <string name="parity_apps_reorder_reason">el orden se escribe en la pulsera, algo que esta app todavía no puede hacer.</string>
+    <string name="parity_apps_music">Controlar la música desde la pulsera</string>
+    <string name="parity_apps_music_reason">necesita el enlace con la pulsera y acceso a la sesión multimedia del teléfono. Aún no está disponible.</string>
+    <string name="parity_system_title">Buscar la pulsera</string>
+    <string name="parity_system_find">Buscar mi pulsera</string>
+    <string name="parity_system_find_reason">haría vibrar la pulsera y necesita el enlace con ella. No se envía nada.</string>
+    <string name="parity_more_title">Versiones y ayuda</string>
+    <string name="parity_more_app_version">Versión de MiFitREA</string>
+    <string name="parity_more_band_version">Versión del software de la pulsera</string>
+    <string name="parity_more_help">La ayuda de la pulsera sigue en Mi Fitness. MiFitREA no tiene cuenta ni ayuda en línea.</string>
+    <string name="parity_security_title">Seguridad</string>
+    <string name="parity_security_lock">Bloqueo de la pulsera y protección de la conexión</string>
+    <string name="parity_security_lock_reason">dependen de la pulsera y de su vinculación. MiFitREA no las cambia.</string>
+    <string name="parity_pairing_title">Vinculación</string>
+    <string name="parity_unlink">Desvincular la pulsera</string>
+    <string name="parity_unlink_reason">desvincular cambiaría la vinculación, que MiFitREA nunca toca. Este botón no hace nada. Desvincula desde Mi Fitness si lo necesitas.</string>
+    <string name="parity_more_unknown">Versión desconocida</string>
+    <string name="parity_more_band_not_read">Aún no leída de la pulsera</string>
+</resources>

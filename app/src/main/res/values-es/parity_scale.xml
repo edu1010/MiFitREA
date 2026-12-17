@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parity_scale_pending_title">Datos pendientes de asignar</string>
+    <string name="parity_scale_pending_body">Aquí se listarían las pesadas que la báscula guarda hasta recogerlas, también las de otras personas, para asignarlas o descartarlas. Requiere la conexión con la báscula.</string>
+    <string name="parity_scale_pending_count">Pendiente: no se ha recogido nada de la báscula y no se supone ninguna cantidad.</string>
+    <string name="parity_scale_collect">Recoger datos de la báscula</string>
+    <string name="parity_scale_collect_reason">La recogida por Bluetooth aún no está disponible. Este botón no hace nada.</string>
+    <string name="parity_scale_gateway_title">Pasarela Bluetooth Mesh</string>
+    <string name="parity_scale_gateway_status">Sin soporte en esta app</string>
+    <string name="parity_scale_gateway_body">La conexión de la báscula y una pasarela Mesh son cosas distintas en Xiaomi Home. MiFitREA no usa pasarela y su soporte no se ha comprobado.</string>
+</resources>

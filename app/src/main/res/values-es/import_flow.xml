@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_flow_title">Importar desde Mi Fitness</string>
+    <string name="import_flow_origin">Consulta los entrenamientos que Mi Fitness haya compartido con Health Connect en los últimos 7 días.</string>
+    <string name="import_flow_no_bluetooth">Si falta un entrenamiento, abre Mi Fitness, toca Dispositivo → Sincronizar y vuelve aquí.</string>
+    <string name="import_flow_permissions">Al pulsar Leer, concede acceso a Ejercicio. La distancia, los pasos, las calorías activas, el pulso y la velocidad son opcionales.</string>
+    <string name="import_flow_routes">Las rutas y sus coordenadas quedan excluidas.</string>
+    <string name="import_flow_privacy">Solo se guardan en este teléfono los entrenamientos que elijas y confirmes.</string>
+    <string name="import_flow_read">Leer los últimos 7 días</string>
+    <string name="import_flow_close">Cerrar</string>
+    <string name="import_flow_cancel">Cancelar</string>
+    <string name="import_flow_back">Volver al inicio</string>
+
+    <string name="import_flow_reading_title">Leyendo</string>
+    <string name="import_flow_reading">Consultando Health Connect. No se está guardando nada.</string>
+
+    <string name="import_flow_unavailable_title">Importación no disponible</string>
+    <string name="import_flow_unavailable">No se puede leer Health Connect en esta instalación o en este teléfono. No se ha leído ni guardado nada.</string>
+    <string name="import_flow_permission_title">Falta un permiso</string>
+    <string name="import_flow_permission">Sin acceso a Ejercicio no se ha leído nada. Vuelve al inicio y abre los ajustes de Health Connect para revisar el permiso.</string>
+    <string name="import_flow_revoked_title">Permiso retirado</string>
+    <string name="import_flow_revoked">Se ha retirado un permiso durante la lectura. Se ha descartado lo leído y no se ha guardado nada.</string>
+    <string name="import_flow_read_failed_title">No se ha podido leer</string>
+    <string name="import_flow_read_failed">Ha fallado la lectura de Health Connect. No se ha guardado nada. Puedes volver e intentarlo de nuevo.</string>
+    <string name="import_flow_save_failed_title">No se ha podido guardar</string>
+    <string name="import_flow_save_failed">No se ha podido guardar la importación y no ha cambiado nada. Vuelve y lee de nuevo para reintentarlo.</string>
+
+    <string name="import_flow_done_title">Importación terminada</string>
+    <string name="import_flow_done">Los entrenamientos elegidos están guardados en este teléfono.</string>
+    <string name="import_flow_unchanged_title">Sin cambios</string>
+    <string name="import_flow_unchanged">No había nada nuevo que añadir o actualizar entre los entrenamientos elegidos.</string>
+    <string name="import_flow_conflicts_title">Terminada con conflictos</string>
+    <string name="import_flow_conflicts">Se ha procesado la importación, pero algunos entrenamientos pueden coincidir con registros de otra fuente. No se ha marcado ninguno de ellos como duplicado.</string>
+    <string name="import_flow_partial_title">Importación parcial</string>
+    <string name="import_flow_partial">Se han añadido o actualizado entrenamientos, pero la importación no está completa.</string>
+    <string name="import_flow_partial_unwritten">No se ha añadido ni actualizado nada nuevo y la importación no está completa.</string>
+    <string name="import_flow_nothing_title">Nada seleccionado</string>
+    <string name="import_flow_nothing">No se ha guardado nada.</string>
+    <string name="import_flow_refused_title">Importación rechazada</string>
+    <string name="import_flow_refused">Los entrenamientos elegidos no han superado las comprobaciones. No se ha guardado nada.</string>
+    <string name="import_flow_refused_mixed">La lectura mezcla registros de varias apps.</string>
+    <string name="import_flow_refused_origin">El origen de los registros no es Mi Fitness.</string>
+
+    <string name="import_flow_count_created">Añadidos: %1$d</string>
+    <string name="import_flow_count_updated">Actualizados: %1$d</string>
+    <string name="import_flow_count_unchanged">Ya guardados, sin cambios: %1$d</string>
+    <string name="import_flow_count_stale">Anteriores a la versión guardada, ignorados: %1$d</string>
+    <string name="import_flow_count_retained">Conservan valores de una lectura anterior: %1$d</string>
+    <string name="import_flow_count_duplicates">Enlazados como duplicados de otra fuente: %1$d</string>
+    <string name="import_flow_count_conflicts">Conflictos con otra fuente: %1$d</string>
+    <string name="import_flow_count_unselected">No seleccionados: %1$d</string>
+    <string name="import_flow_count_rejected">Registros no válidos rechazados al leer: %1$d</string>
+    <string name="import_flow_count_skipped">Registros de otras apps omitidos: %1$d</string>
+    <string name="import_flow_key_not_in_batch">No guardados, no formaban parte de esta revisión: %1$d</string>
+    <string name="import_flow_key_not_imported">No guardados, no son registros importados: %1$d</string>
+    <string name="import_flow_key_duplicate">No guardados, ya marcados como duplicados: %1$d</string>
+    <string name="import_flow_key_source">No guardados, el origen no coincide: %1$d</string>
+    <string name="import_flow_key_route">No guardados, contienen una ruta: %1$d</string>
+    <string name="import_flow_key_invalid">No guardados, datos no válidos: %1$d</string>
+    <string name="import_flow_incomplete">Algunos entrenamientos guardados tienen datos incompletos.</string>
+    <string name="import_flow_mark_unreadable">No se ha podido leer el registro de avance de la importación, así que no se ha actualizado.</string>
+    <string name="sync_start">Sincronizar</string>
+    <string name="sync_open_mi">Abrir Mi Fitness</string>
+    <string name="sync_access">Ajustes de Health Connect</string>
+    <string name="sync_open_failed">No se pudo abrir la aplicación en este teléfono.</string>
+    <string name="sync_policy_title">MiFitREA y tus datos de salud</string>
+    <string name="sync_policy_body">Al pulsar Leer, MiFitREA consulta en Health Connect los entrenamientos de Mi Fitness de los últimos 7 días. Necesita acceso a Ejercicio para mostrar las sesiones. Si lo permites, añade distancia, pasos, velocidad, pulso y calorías activas al detalle y al historial. No consulta rutas ni escribe en Health Connect.\n\nLa vista previa se descarta al cancelar. Los entrenamientos que confirmas se guardan en la base privada del teléfono. MiFitREA no tiene acceso a Internet ni hace copias de seguridad. Mi Fitness gestiona sus propios datos por separado.\n\nPuedes retirar el acceso en Health Connect. Las copias guardadas se conservan hasta que borres los datos de MiFitREA o desinstales la aplicación.</string>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="health_title">Health</string>
+    <string name="health_back">Back</string>
+    <string name="health_demo_title">DEMO · invented data</string>
+    <string name="health_demo_body">Demo mode shows made-up series so you can explore the screens. Nothing comes from your band or scale, and nothing is saved.</string>
+    <string name="health_demo_switch">Demo mode</string>
+    <string name="health_real_note">Showing only data received from your devices. Missing series stay empty until they are read.</string>
+
+    <string name="health_card_activity">Activity</string>
+    <string name="health_card_weight">Weight</string>
+    <string name="health_card_workouts">Workouts</string>
+    <string name="health_card_sleep">Sleep</string>
+    <string name="health_card_heart">Heart rate</string>
+    <string name="health_card_spo2">Blood oxygen</string>
+    <string name="health_card_stress">Stress</string>
+    <string name="health_card_vitality">Vitality</string>
+    <string name="health_card_goals">Goals</string>
+
+    <string name="health_pending">No data yet. Reading this series from the band is not available yet.</string>
+    <string name="health_updated">Updated %1$s</string>
+    <string name="health_open">Details</string>
+    <string name="health_no_data_day">no data</string>
+
+    <string name="health_steps">Steps</string>
+    <string name="health_active_minutes">Active minutes</string>
+    <string name="health_active_kcal">Active energy</string>
+    <string name="health_unit_minutes">min</string>
+    <string name="health_unit_kcal">kcal</string>
+    <string name="health_ring_value">%1$s: %2$s of %3$s %4$s</string>
+    <string name="health_ring_missing">%1$s: no data, goal %2$s %3$s</string>
+    <string name="health_activity_day">Day: %1$s</string>
+    <string name="health_week_title">Last 7 days</string>
+    <string name="health_week_compare">Average steps per recorded day: %1$s, %2$s than the previous 7 days.</string>
+    <string name="health_week_compare_more">%1$d%% more</string>
+    <string name="health_week_compare_less">%1$d%% less</string>
+    <string name="health_week_compare_same">no change</string>
+    <string name="health_week_compare_na">Average steps per recorded day: %1$s. The previous 7 days have no data to compare.</string>
+    <string name="health_week_no_compare">Not enough days to compare weeks.</string>
+    <string name="health_goals_met_day">%1$d of 3 goals</string>
+
+    <string name="health_workouts_count">%1$d workouts in the last 7 days</string>
+    <string name="health_workouts_none">No workouts in the last 7 days.</string>
+    <string name="health_workouts_latest">Latest: %1$s, %2$s</string>
+    <string name="health_workouts_totals">In workouts only: active time %1$s · energy %2$s · steps %3$s</string>
+    <string name="health_workouts_note">These totals count only what the workouts recorded. They are not the daily total.</string>
+    <string name="health_workouts_open">Open workouts</string>
+    <string name="health_missing">—</string>
+
+    <string name="health_weight_latest">%1$s kg · %2$s</string>
+    <string name="health_weight_delta">%1$s kg since the previous reading</string>
+    <string name="health_weight_flat">No change since the previous reading</string>
+    <string name="health_weight_first">First reading</string>
+    <string name="health_weight_bmi">BMI %1$s</string>
+    <string name="health_weight_none">No weight recorded.</string>
+    <string name="health_weight_open">Open weight</string>
+    <string name="health_weight_origin_device">Scale</string>
+    <string name="health_weight_origin_manual">Entered by hand</string>
+    <string name="health_weight_origin_imported">Imported</string>
+    <string name="health_weight_origin_demo">DEMO</string>
+
+    <string name="health_sleep_asleep">Asleep %1$s</string>
+    <string name="health_sleep_night">Night ending %1$s</string>
+    <string name="health_sleep_score">Score %1$d of 100</string>
+    <string name="health_sleep_no_score">No score from the source</string>
+    <string name="health_sleep_in_bed">Time in bed: %1$s</string>
+    <string name="health_sleep_efficiency">Efficiency: %1$d%%</string>
+    <string name="health_sleep_awakenings">Awakenings: %1$d</string>
+    <string name="health_sleep_latency">Time to fall asleep: %1$s</string>
+    <string name="health_sleep_regularity">Bedtime varies by %1$s across %2$d nights</string>
+    <string name="health_sleep_regularity_na">Regularity needs at least 3 nights.</string>
+    <string name="health_sleep_stage_line">%1$s: %2$s (%3$d%%)</string>
+    <string name="health_sleep_span_line">%1$s – %2$s · %3$s</string>
+    <string name="health_stage_awake">Awake</string>
+    <string name="health_stage_light">Light</string>
+    <string name="health_stage_deep">Deep</string>
+    <string name="health_stage_rem">REM</string>
+
+    <string name="health_hr_last">%1$d bpm</string>
+    <string name="health_hr_range">Day range %1$d–%2$d bpm · average %3$d bpm</string>
+    <string name="health_hr_zones_pending">Heart rate zones need a maximum heart rate from the profile. Not available yet.</string>
+    <string name="health_spo2_last">%1$s%%</string>
+    <string name="health_spo2_range">Minimum %1$s%% · maximum %2$s%% · average %3$s%%</string>
+    <string name="health_stress_last">%1$d · %2$s</string>
+    <string name="health_stress_bands_note">Bands are provisional and defined by this app, not by the band.</string>
+    <string name="health_stress_relaxed">Relaxed</string>
+    <string name="health_stress_normal">Normal</string>
+    <string name="health_stress_medium">Medium</string>
+    <string name="health_stress_high">High</string>
+    <string name="health_vitality_week">%1$d points in 7 days</string>
+    <string name="health_vitality_level">%1$s effort: %2$d points</string>
+    <string name="health_level_low">Low</string>
+    <string name="health_level_medium">Medium</string>
+    <string name="health_level_high">High</string>
+    <string name="health_series_line">%1$s · %2$s</string>
+
+    <string name="health_goals_reached">%1$d of %2$d days with all goals met</string>
+    <string name="health_goals_reached_none">No day has all three values yet.</string>
+    <string name="health_goals_edit">Edit goals</string>
+    <string name="health_goals_done">Done</string>
+    <string name="health_goals_less">Decrease %1$s</string>
+    <string name="health_goals_more">Increase %1$s</string>
+    <string name="health_goals_value">%1$s goal: %2$s %3$s</string>
+
+    <string name="health_organize">Organize cards</string>
+    <string name="health_organize_title">Organize cards</string>
+    <string name="health_organize_body">Choose which cards show and their order.</string>
+    <string name="health_organize_up">Move %1$s up</string>
+    <string name="health_organize_down">Move %1$s down</string>
+    <string name="health_organize_show">Show %1$s</string>
+    <string name="health_organize_hidden">Hidden</string>
+    <string name="health_organize_all_hidden">All cards are hidden. Open Organize cards to show them.</string>
+</resources>

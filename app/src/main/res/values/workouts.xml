@@ -5,7 +5,7 @@
     <string name="workout_detail_title">Workout</string>
     <string name="workout_back">Back</string>
     <string name="workout_demo_title">Demo mode · invented data</string>
-    <string name="workout_demo_body">The demo loads made-up workouts stored on this phone. Bluetooth connection with the band is still pending: nothing is read from it.</string>
+    <string name="workout_demo_body">The demo saves two simulated workouts on this phone. Use Sync to check the connection or import data from Mi Fitness.</string>
     <string name="workout_last_load">Last completed demo load: %1$s</string>
     <string name="workout_last_load_never">No completed demo load yet.</string>
     <string name="workout_sync_demo">Sync demo</string>
@@ -82,7 +82,7 @@
     <string name="workout_route_demo">Simulated route for the demo. No GPS was used.</string>
     <string name="workout_section_calculated">Calculated on this phone</string>
     <string name="workout_heart_rate_unknown_period">The sampling interval is unknown, so the samples are not joined.</string>
-    <string name="workout_demo_bluetooth_pending">Bluetooth pending: nothing is read from the band.</string>
+    <string name="workout_demo_bluetooth_pending">The demo does not access the band.</string>
     <plurals name="workout_sync_missing_data">
         <item quantity="one">%1$d workout is missing data.</item>
         <item quantity="other">%1$d workouts are missing data.</item>

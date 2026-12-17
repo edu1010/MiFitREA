@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_health">Health</string>
+    <string name="nav_training">Train</string>
+    <string name="nav_band">Band 10</string>
+    <string name="nav_scale">S400</string>
+    <string name="nav_settings">Settings</string>
+    <string name="home_scale_save_error">Could not save this measurement. Check the values and try again.</string>
+    <string name="home_retry">Could not read history. Try again</string>
+    <string name="home_connections">Connections and privacy</string>
+    <string name="home_connections_body">Check your band connection or import workouts from Health Connect. Strava, Google Fit, Suunto and Zepp Life connections are inactive.</string>
+    <string name="home_permissions">App permissions</string>
+    <string name="home_language">Language</string>
+    <string name="home_auto">System</string>
+    <string name="home_es">Español</string>
+    <string name="home_en">English</string>
+    <string name="home_export">Local report</string>
+    <string name="home_preview">Workouts · %1$d\nWeighings · %2$d</string>
+    <string name="home_export_body">The JSON file includes saved workout summaries and health measurements with dates and sources. Routes, IDs and demos are excluded. Choose a folder on this phone to keep it local.</string>
+    <string name="home_save">Save JSON report</string>
+    <string name="home_saved">Report saved</string>
+    <string name="home_exporting">Saving…</string>
+    <string name="home_error">Could not complete the operation.</string>
+</resources>

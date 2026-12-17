@@ -5,7 +5,7 @@
     <string name="workout_detail_title">Entrenamiento</string>
     <string name="workout_back">Volver</string>
     <string name="workout_demo_title">Modo demo · datos inventados</string>
-    <string name="workout_demo_body">La demo carga entrenamientos ficticios que se guardan en este teléfono. La conexión Bluetooth con la pulsera sigue pendiente: no se lee nada de ella.</string>
+    <string name="workout_demo_body">La demo guarda dos entrenamientos ficticios en este teléfono. Usa Sincronizar para comprobar la conexión o importar datos de Mi Fitness.</string>
     <string name="workout_last_load">Última carga de demo completada: %1$s</string>
     <string name="workout_last_load_never">Todavía no se ha completado ninguna carga de demo.</string>
     <string name="workout_sync_demo">Sincronizar demo</string>
@@ -82,7 +82,7 @@
     <string name="workout_route_demo">Recorrido simulado para la demo. No se ha usado el GPS.</string>
     <string name="workout_section_calculated">Calculado en este teléfono</string>
     <string name="workout_heart_rate_unknown_period">Se desconoce el intervalo de muestreo, por lo que las muestras no se unen.</string>
-    <string name="workout_demo_bluetooth_pending">Bluetooth pendiente: no se lee nada de la pulsera.</string>
+    <string name="workout_demo_bluetooth_pending">La demo no consulta la pulsera.</string>
     <plurals name="workout_sync_missing_data">
         <item quantity="one">%1$d entrenamiento tiene datos incompletos.</item>
         <item quantity="many">%1$d entrenamientos tienen datos incompletos.</item>

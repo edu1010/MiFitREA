@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="band_device">Xiaomi Smart Band 10</string>
+    <string name="band_checking">Checking Bluetooth…</string>
+    <string name="band_unsupported">Bluetooth is unavailable on this phone.</string>
+    <string name="band_permission">Allow Nearby devices access to check the connection.</string>
+    <string name="band_denied">Access denied. You can allow Nearby devices in MiFitREA settings.</string>
+    <string name="band_off">Bluetooth is off</string>
+    <string name="band_missing">No Smart Band 10 recognized among paired devices.</string>
+    <string name="band_bonded">Paired · connection unconfirmed</string>
+    <string name="band_connected">Connected over Bluetooth</string>
+    <string name="band_disconnected">Band disconnected</string>
+    <string name="band_ambiguous">Multiple matching bands found. None selected.</string>
+    <string name="band_unavailable">Could not check the connection.</string>
+    <string name="band_scope">MiFitREA checks the link without opening Mi Fitness. Direct workout downloads are not available yet.</string>
+    <string name="band_check">Check connection</string>
+    <string name="band_refresh">Refresh status</string>
+    <string name="band_read">Read battery and services</string>
+    <string name="band_reading">Reading the band…</string>
+    <string name="band_no_le">Could not confirm an existing Bluetooth Low Energy link to the band. This check needs that link.</string>
+    <string name="band_read_error">Could not read the standard Bluetooth services on the band.</string>
+    <string name="band_timeout">The band did not respond in time.</string>
+    <string name="band_level">Band battery · %1$d%%</string>
+    <string name="band_no_level">Battery unavailable</string>
+    <string name="band_present">detected</string>
+    <string name="band_not_present">not detected</string>
+    <string name="band_result">%1$s\nHeart rate service · %2$s\nFitness machine service · %3$s</string>
+</resources>

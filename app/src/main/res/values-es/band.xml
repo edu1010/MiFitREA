@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="band_device">Xiaomi Smart Band 10</string>
+    <string name="band_checking">Comprobando Bluetooth…</string>
+    <string name="band_unsupported">Este teléfono no admite Bluetooth.</string>
+    <string name="band_permission">Permite el acceso a Dispositivos cercanos para comprobar la conexión.</string>
+    <string name="band_denied">Sin permiso para comprobar la conexión. Puedes dar acceso a Dispositivos cercanos en los ajustes de MiFitREA.</string>
+    <string name="band_off">Bluetooth desactivado</string>
+    <string name="band_missing">No se reconoce una Smart Band 10 entre los dispositivos vinculados.</string>
+    <string name="band_bonded">Pulsera vinculada · conexión sin confirmar</string>
+    <string name="band_connected">Conectada por Bluetooth</string>
+    <string name="band_disconnected">Pulsera desconectada</string>
+    <string name="band_ambiguous">Hay varias pulseras compatibles. No se ha elegido ninguna.</string>
+    <string name="band_unavailable">No se pudo consultar la conexión.</string>
+    <string name="band_scope">MiFitREA comprueba el enlace sin abrir Mi Fitness. La descarga directa de entrenamientos aún no está disponible.</string>
+    <string name="band_check">Comprobar conexión</string>
+    <string name="band_refresh">Actualizar estado</string>
+    <string name="band_read">Leer batería y servicios</string>
+    <string name="band_reading">Leyendo la pulsera…</string>
+    <string name="band_no_le">No se ha podido confirmar una conexión Bluetooth de bajo consumo con la pulsera. Esta consulta necesita ese enlace.</string>
+    <string name="band_read_error">La pulsera no ha facilitado los datos por Bluetooth estándar.</string>
+    <string name="band_timeout">La pulsera no ha respondido a tiempo.</string>
+    <string name="band_level">Batería de la pulsera · %1$d%%</string>
+    <string name="band_no_level">Batería no disponible</string>
+    <string name="band_present">detectado</string>
+    <string name="band_not_present">no detectado</string>
+    <string name="band_result">%1$s\nServicio de pulso · %2$s\nServicio de máquinas de ejercicio · %3$s</string>
+</resources>

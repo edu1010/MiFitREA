@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="parity_scale_pending_title">Data waiting to be assigned</string>
+    <string name="parity_scale_pending_body">Weighings that the scale keeps until they are collected, including ones from other people, would be listed here to assign or discard. This needs the scale connection.</string>
+    <string name="parity_scale_pending_count">Pending: nothing has been collected from the scale, and no count is assumed.</string>
+    <string name="parity_scale_collect">Collect data from the scale</string>
+    <string name="parity_scale_collect_reason">Bluetooth collection is not available yet. This button does nothing.</string>
+    <string name="parity_scale_gateway_title">Bluetooth Mesh gateway</string>
+    <string name="parity_scale_gateway_status">Not supported by this app</string>
+    <string name="parity_scale_gateway_body">The scale connection and a Mesh gateway are separate things in Xiaomi Home. MiFitREA does not use a gateway, and its support has not been verified.</string>
+</resources>

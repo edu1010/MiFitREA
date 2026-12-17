@@ -67,13 +67,10 @@ fun interface PermissionChecker {
  * de android.jar 34, 35 y 36 (PlatformConstantsTest). Se usan literales para no depender de campos
  * añadidos en la API 35.
  *
- * Permisos futuros mínimos para el manifiesto (no se declaran en esta entrega):
- * READ_EXERCISE obligatorio; READ_HEART_RATE, READ_DISTANCE, READ_STEPS, READ_SPEED,
- * READ_ACTIVE_CALORIES_BURNED y READ_TOTAL_CALORIES_BURNED opcionales por métrica;
- * READ_EXERCISE_ROUTES sólo si el usuario activa rutas (existe desde la API 35; en la 34 la ruta de
- * otra app sólo llega con el consentimiento por sesión). READ_HEALTH_DATA_HISTORY y
- * READ_HEALTH_DATA_IN_BACKGROUND (API 35) sólo cuando se activen historial antiguo o segundo plano.
- * Ningún permiso WRITE_*.
+ * La importación manual requiere READ_EXERCISE. El manifiesto declara además READ_HEART_RATE,
+ * READ_DISTANCE, READ_STEPS, READ_SPEED y READ_ACTIVE_CALORIES_BURNED como métricas opcionales.
+ * Las constantes para calorías totales y rutas permiten probar el adaptador por separado.
+ * La aplicación no solicita esas dos lecturas ni permisos de escritura, historial o segundo plano.
  */
 object HcPlatformPermissions {
     const val READ_EXERCISE = "android.permission.health.READ_EXERCISE"
