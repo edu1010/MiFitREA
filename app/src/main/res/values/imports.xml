@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Review import</string>
+    <string name="import_intro">Mi Fitness workouts read through Health Connect. Choose the ones to keep. The device that recorded them is not identified.</string>
+    <string name="import_local_only">Nothing is saved until you confirm. Selected workouts are stored only on this phone.</string>
+    <string name="import_no_coordinates">Route coordinates are not imported.</string>
+    <plurals name="import_skipped">
+        <item quantity="one">%1$d record from another app was skipped.</item>
+        <item quantity="other">%1$d records from other apps were skipped.</item>
+    </plurals>
+    <plurals name="import_rejected">
+        <item quantity="one">%1$d record was rejected as invalid and is not listed.</item>
+        <item quantity="other">%1$d records were rejected as invalid and are not listed.</item>
+    </plurals>
+    <string name="import_empty">There are no workouts to review.</string>
+    <string name="import_selected">Selected</string>
+    <string name="import_not_selected">Not selected</string>
+    <string name="import_blocked_route">Cannot be imported: it contains route coordinates.</string>
+    <string name="import_blocked_origin">Cannot be imported: its source is not validated as Mi Fitness.</string>
+    <string name="import_time_range">%1$s to %2$s</string>
+    <string name="import_time_range_next_day">%1$s to %2$s, %3$s</string>
+    <string name="import_zone">Time zone: %1$s</string>
+    <string name="import_zone_assumed">The source did not record a time zone. %1$s is assumed.</string>
+    <string name="import_elapsed">Elapsed time: %1$s</string>
+    <string name="import_active">Active time: %1$s</string>
+    <string name="import_distance">Distance: %1$s</string>
+    <string name="import_provenance">Source: Mi Fitness, via %1$s</string>
+    <string name="import_partial">Incomplete data: part of the expected information was not received.</string>
+    <string name="import_note_not_granted">Not read, no permission: %1$s.</string>
+    <string name="import_note_unreliable">Left out because the records overlap or extend beyond the workout: %1$s.</string>
+    <string name="import_note_conflicting">Incomplete readings, conflicting values were left out: %1$s.</string>
+    <string name="import_note_energy">Energy values are inconsistent and were left out.</string>
+    <string name="import_note_pauses">Pauses could not be read.</string>
+    <string name="import_note_laps">Some laps were left out.</string>
+    <string name="import_note_sport_unmapped">The activity type is not recognised.</string>
+    <string name="import_note_sport_from_route">Classed as outdoor walk because the source has a route.</string>
+    <string name="import_note_route_excluded">Route coordinates are excluded from this workout.</string>
+    <string name="import_metric_distance">distance</string>
+    <string name="import_metric_steps">steps</string>
+    <string name="import_metric_active_energy">active energy</string>
+    <string name="import_metric_total_energy">total energy</string>
+    <string name="import_metric_heart_rate">heart rate</string>
+    <string name="import_metric_speed">speed</string>
+    <string name="import_selection_count">Selected: %1$d of %2$d</string>
+    <string name="import_saving">Saving…</string>
+    <string name="import_confirm">Import selected (%1$d)</string>
+    <string name="import_cancel">Cancel</string>
+    <string name="import_blocked_invalid">Cannot be imported: its data is not valid for import.</string>
+    <string name="import_refused_mixed">This batch mixes data from several apps, so it is refused as a whole. Only Mi Fitness data can be imported, on its own.</string>
+    <string name="import_refused_origin">This batch comes from an app other than Mi Fitness, so it is refused as a whole.</string>
+    <string name="import_refused_nothing_saved">Nothing has been saved.</string>
+</resources>

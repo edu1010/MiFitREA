@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chart_details_show">Ver como texto</string>
+    <string name="chart_details_hide">Ocultar texto</string>
+    <string name="chart_time_unknown">hora no registrada</string>
+
+    <string name="chart_route_empty">Sin recorrido registrado para este entrenamiento.</string>
+    <string name="chart_route_single">Recorrido: un solo punto registrado, %1$s.</string>
+    <string name="chart_route_summary">Recorrido sin mapa, norte arriba: %2$s en %1$s. Inicio: %3$s. Fin: %4$s.</string>
+    <string name="chart_route_segment">Tramo %1$d: de %2$s a %3$s, %4$s.</string>
+    <string name="chart_route_legend">○ Inicio · ■ Fin · Los huecos no se unen</string>
+    <string name="chart_distance_meters">%1$s m</string>
+    <string name="chart_distance_kilometers">%1$s km</string>
+
+    <string name="chart_heart_empty">Sin muestras de frecuencia cardiaca en este entrenamiento.</string>
+    <string name="chart_heart_axis">Frecuencia cardiaca (lpm)</string>
+    <string name="chart_heart_summary">Frecuencia cardiaca de %1$s a %2$s: muestra mínima %3$d lpm, máxima %4$d lpm; %5$s en %6$s. Los datos ausentes quedan en blanco.</string>
+    <string name="chart_heart_summary_isolated">Frecuencia cardiaca de %1$s a %2$s: muestra mínima %3$d lpm, máxima %4$d lpm; %5$s, sin unir entre sí.</string>
+    <string name="chart_heart_point">%1$s: %2$d lpm.</string>
+    <string name="chart_heart_segment">Tramo %1$d: de %2$s a %3$s, de %4$d a %5$d lpm, %6$s.</string>
+    <string name="chart_heart_pause">Pausa de %1$s a %2$s.</string>
+    <string name="chart_heart_pause_legend">Áreas sombreadas: pausas</string>
+
+    <plurals name="chart_segments">
+        <item quantity="one">%1$d tramo</item>
+        <item quantity="many">%1$d tramos</item>
+        <item quantity="other">%1$d tramos</item>
+    </plurals>
+    <plurals name="chart_points">
+        <item quantity="one">%1$d punto</item>
+        <item quantity="many">%1$d puntos</item>
+        <item quantity="other">%1$d puntos</item>
+    </plurals>
+    <plurals name="chart_samples">
+        <item quantity="one">%1$d muestra</item>
+        <item quantity="many">%1$d muestras</item>
+        <item quantity="other">%1$d muestras</item>
+    </plurals>
+    <plurals name="chart_details_more">
+        <item quantity="one">%1$d línea más sin mostrar.</item>
+        <item quantity="many">%1$d líneas más sin mostrar.</item>
+        <item quantity="other">%1$d líneas más sin mostrar.</item>
+    </plurals>
+</resources>

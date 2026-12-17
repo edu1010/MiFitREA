@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_all_months">All months</string>
+    <string name="history_one_month">One month</string>
+    <string name="history_previous_month">Previous month</string>
+    <string name="history_next_month">Next month</string>
+    <string name="history_period_empty">No activity in this period.</string>
+    <string name="history_go_latest">Go to the latest month with activity</string>
+    <string name="history_see_all">See all months</string>
+    <string name="history_summary">Summary</string>
+    <plurals name="history_workouts">
+        <item quantity="one">%1$d workout</item>
+        <item quantity="other">%1$d workouts</item>
+    </plurals>
+    <string name="history_incomplete">Incomplete total. Workouts with data: %1$d/%2$d</string>
+    <string name="history_by_sport">By sport · bars show the share of workouts, not of time</string>
+    <string name="history_active_incomplete">%1$s active (incomplete)</string>
+    <string name="history_active_missing">active time not available</string>
+    <string name="history_activity">Activity by day</string>
+    <string name="history_chart_description">Active time chart for %1$s. Days with workouts: %2$d of %3$d.</string>
+    <string name="history_chart_longest">Active time per day. Tallest bar: %1$s.</string>
+    <string name="history_chart_missing">An outlined mark means a workout without recorded active time.</string>
+    <string name="history_show_days">Show days as text</string>
+    <string name="history_hide_days">Hide days as text</string>
+    <string name="history_day_line">%1$s: %2$s, %3$s</string>
+</resources>

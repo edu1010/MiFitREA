@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chart_details_show">Show as text</string>
+    <string name="chart_details_hide">Hide text</string>
+    <string name="chart_time_unknown">time not recorded</string>
+
+    <string name="chart_route_empty">No route recorded for this workout.</string>
+    <string name="chart_route_single">Route: a single recorded point, %1$s.</string>
+    <string name="chart_route_summary">Route without a map, north up: %2$s in %1$s. Start: %3$s. End: %4$s.</string>
+    <string name="chart_route_segment">Segment %1$d: %2$s to %3$s, %4$s.</string>
+    <string name="chart_route_legend">○ Start · ■ End · Gaps are not joined</string>
+    <string name="chart_distance_meters">%1$s m</string>
+    <string name="chart_distance_kilometers">%1$s km</string>
+
+    <string name="chart_heart_empty">No heart-rate samples in this workout.</string>
+    <string name="chart_heart_axis">Heart rate (bpm)</string>
+    <string name="chart_heart_summary">Heart rate from %1$s to %2$s: lowest sample %3$d bpm, highest %4$d bpm; %5$s in %6$s. Missing data is left blank.</string>
+    <string name="chart_heart_summary_isolated">Heart rate from %1$s to %2$s: lowest sample %3$d bpm, highest %4$d bpm; %5$s, not joined to each other.</string>
+    <string name="chart_heart_point">%1$s: %2$d bpm.</string>
+    <string name="chart_heart_segment">Segment %1$d: %2$s to %3$s, %4$d to %5$d bpm, %6$s.</string>
+    <string name="chart_heart_pause">Pause from %1$s to %2$s.</string>
+    <string name="chart_heart_pause_legend">Shaded areas: pauses</string>
+
+    <plurals name="chart_segments">
+        <item quantity="one">%1$d segment</item>
+        <item quantity="other">%1$d segments</item>
+    </plurals>
+    <plurals name="chart_points">
+        <item quantity="one">%1$d point</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+    <plurals name="chart_samples">
+        <item quantity="one">%1$d sample</item>
+        <item quantity="other">%1$d samples</item>
+    </plurals>
+    <plurals name="chart_details_more">
+        <item quantity="one">%1$d more line not listed.</item>
+        <item quantity="other">%1$d more lines not listed.</item>
+    </plurals>
+</resources>

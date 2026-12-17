@@ -1,0 +1,760 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 2,
+    "identityHash": "fce80230b6a44f17e68164a1e8bd9e74",
+    "entities": [
+      {
+        "tableName": "workout_session",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `seq` INTEGER NOT NULL, `provenance` TEXT NOT NULL, `intermediary` TEXT, `sport` TEXT NOT NULL, `start_epoch_s` INTEGER NOT NULL, `start_nano` INTEGER NOT NULL, `end_epoch_s` INTEGER NOT NULL, `end_nano` INTEGER NOT NULL, `zone_id` TEXT NOT NULL, `pauses_documented` INTEGER NOT NULL, `distance_m` REAL, `steps` INTEGER, `active_kcal` REAL, `total_kcal` REAL, `avg_hr` INTEGER, `max_hr` INTEGER, `active_duration_s` INTEGER, `active_duration_nano` INTEGER, `route_origin` TEXT, `received` TEXT NOT NULL, `expected` TEXT NOT NULL, `dup_source_id` TEXT, `dup_external_id` TEXT, PRIMARY KEY(`source_id`, `external_id`))",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "seq",
+            "columnName": "seq",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "provenance",
+            "columnName": "provenance",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "intermediary",
+            "columnName": "intermediary",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "sport",
+            "columnName": "sport",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startEpochS",
+            "columnName": "start_epoch_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startNano",
+            "columnName": "start_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endEpochS",
+            "columnName": "end_epoch_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endNano",
+            "columnName": "end_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "zoneId",
+            "columnName": "zone_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pausesDocumented",
+            "columnName": "pauses_documented",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "distanceM",
+            "columnName": "distance_m",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "steps",
+            "columnName": "steps",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "activeKcal",
+            "columnName": "active_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "totalKcal",
+            "columnName": "total_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "avgHeartRate",
+            "columnName": "avg_hr",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "maxHeartRate",
+            "columnName": "max_hr",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "activeDurationS",
+            "columnName": "active_duration_s",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "activeDurationNano",
+            "columnName": "active_duration_nano",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "routeOrigin",
+            "columnName": "route_origin",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "received",
+            "columnName": "received",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "expected",
+            "columnName": "expected",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dupSourceId",
+            "columnName": "dup_source_id",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "dupExternalId",
+            "columnName": "dup_external_id",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_workout_session_seq",
+            "unique": true,
+            "columnNames": [
+              "seq"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_workout_session_seq` ON `${TABLE_NAME}` (`seq`)"
+          },
+          {
+            "name": "index_workout_session_start_epoch_s",
+            "unique": false,
+            "columnNames": [
+              "start_epoch_s"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_workout_session_start_epoch_s` ON `${TABLE_NAME}` (`start_epoch_s`)"
+          },
+          {
+            "name": "index_workout_session_dup_source_id_dup_external_id",
+            "unique": false,
+            "columnNames": [
+              "dup_source_id",
+              "dup_external_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_workout_session_dup_source_id_dup_external_id` ON `${TABLE_NAME}` (`dup_source_id`, `dup_external_id`)"
+          }
+        ]
+      },
+      {
+        "tableName": "session_pause",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `position` INTEGER NOT NULL, `start_epoch_s` INTEGER NOT NULL, `start_nano` INTEGER NOT NULL, `end_epoch_s` INTEGER NOT NULL, `end_nano` INTEGER NOT NULL, PRIMARY KEY(`source_id`, `external_id`, `position`), FOREIGN KEY(`source_id`, `external_id`) REFERENCES `workout_session`(`source_id`, `external_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startEpochS",
+            "columnName": "start_epoch_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startNano",
+            "columnName": "start_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endEpochS",
+            "columnName": "end_epoch_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endNano",
+            "columnName": "end_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id",
+            "position"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "workout_session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "source_id",
+              "external_id"
+            ],
+            "referencedColumns": [
+              "source_id",
+              "external_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "session_lap",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `position` INTEGER NOT NULL, `lap_index` INTEGER NOT NULL, `start_epoch_s` INTEGER NOT NULL, `start_nano` INTEGER NOT NULL, `end_epoch_s` INTEGER NOT NULL, `end_nano` INTEGER NOT NULL, `distance_m` REAL, `active_kcal` REAL, `total_kcal` REAL, `avg_hr` INTEGER, PRIMARY KEY(`source_id`, `external_id`, `position`), FOREIGN KEY(`source_id`, `external_id`) REFERENCES `workout_session`(`source_id`, `external_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lapIndex",
+            "columnName": "lap_index",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startEpochS",
+            "columnName": "start_epoch_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startNano",
+            "columnName": "start_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endEpochS",
+            "columnName": "end_epoch_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endNano",
+            "columnName": "end_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "distanceM",
+            "columnName": "distance_m",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "activeKcal",
+            "columnName": "active_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "totalKcal",
+            "columnName": "total_kcal",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "avgHeartRate",
+            "columnName": "avg_hr",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id",
+            "position"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "workout_session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "source_id",
+              "external_id"
+            ],
+            "referencedColumns": [
+              "source_id",
+              "external_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "sample_series",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `type` TEXT NOT NULL, `position` INTEGER NOT NULL, `nominal_period_s` INTEGER, `nominal_period_nano` INTEGER, `point_count` INTEGER NOT NULL, PRIMARY KEY(`source_id`, `external_id`, `type`), FOREIGN KEY(`source_id`, `external_id`) REFERENCES `workout_session`(`source_id`, `external_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nominalPeriodS",
+            "columnName": "nominal_period_s",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "nominalPeriodNano",
+            "columnName": "nominal_period_nano",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "pointCount",
+            "columnName": "point_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id",
+            "type"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "workout_session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "source_id",
+              "external_id"
+            ],
+            "referencedColumns": [
+              "source_id",
+              "external_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "sample_chunk",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `type` TEXT NOT NULL, `chunk` INTEGER NOT NULL, `point_count` INTEGER NOT NULL, `data` BLOB NOT NULL, PRIMARY KEY(`source_id`, `external_id`, `type`, `chunk`), FOREIGN KEY(`source_id`, `external_id`) REFERENCES `workout_session`(`source_id`, `external_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chunk",
+            "columnName": "chunk",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pointCount",
+            "columnName": "point_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "data",
+            "columnName": "data",
+            "affinity": "BLOB",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id",
+            "type",
+            "chunk"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "workout_session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "source_id",
+              "external_id"
+            ],
+            "referencedColumns": [
+              "source_id",
+              "external_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "route_chunk",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `chunk` INTEGER NOT NULL, `point_count` INTEGER NOT NULL, `data` BLOB NOT NULL, PRIMARY KEY(`source_id`, `external_id`, `chunk`), FOREIGN KEY(`source_id`, `external_id`) REFERENCES `workout_session`(`source_id`, `external_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chunk",
+            "columnName": "chunk",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "pointCount",
+            "columnName": "point_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "data",
+            "columnName": "data",
+            "affinity": "BLOB",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id",
+            "chunk"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "workout_session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "source_id",
+              "external_id"
+            ],
+            "referencedColumns": [
+              "source_id",
+              "external_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "pending_fragment_chunk",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `position` INTEGER NOT NULL, `chunk` INTEGER NOT NULL, `kind` TEXT NOT NULL, `data` BLOB NOT NULL, PRIMARY KEY(`source_id`, `external_id`, `position`, `chunk`))",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "chunk",
+            "columnName": "chunk",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kind",
+            "columnName": "kind",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "data",
+            "columnName": "data",
+            "affinity": "BLOB",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id",
+            "position",
+            "chunk"
+          ]
+        }
+      },
+      {
+        "tableName": "sync_state",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `confirmed_cursor` TEXT, `last_completed_s` INTEGER, `last_completed_nano` INTEGER, `last_attempt_s` INTEGER, `last_attempt_nano` INTEGER, `last_error` TEXT, `unacknowledged_cursor` TEXT, PRIMARY KEY(`source_id`))",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confirmedCursor",
+            "columnName": "confirmed_cursor",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "lastCompletedS",
+            "columnName": "last_completed_s",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastCompletedNano",
+            "columnName": "last_completed_nano",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastAttemptS",
+            "columnName": "last_attempt_s",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastAttemptNano",
+            "columnName": "last_attempt_nano",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "lastError",
+            "columnName": "last_error",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "unacknowledgedCursor",
+            "columnName": "unacknowledged_cursor",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id"
+          ]
+        }
+      },
+      {
+        "tableName": "import_provenance",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`source_id` TEXT NOT NULL, `external_id` TEXT NOT NULL, `origin` TEXT NOT NULL, `intermediary` TEXT NOT NULL, `version_modified_s` INTEGER NOT NULL, `version_modified_nano` INTEGER NOT NULL, `client_version` INTEGER NOT NULL, `raw_exercise_type` INTEGER NOT NULL, `notes` TEXT NOT NULL, `retained_metrics` TEXT NOT NULL, `confirmed_at_s` INTEGER NOT NULL, `confirmed_at_nano` INTEGER NOT NULL, PRIMARY KEY(`source_id`, `external_id`), FOREIGN KEY(`source_id`, `external_id`) REFERENCES `workout_session`(`source_id`, `external_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "sourceId",
+            "columnName": "source_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "externalId",
+            "columnName": "external_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "origin",
+            "columnName": "origin",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "intermediary",
+            "columnName": "intermediary",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "versionModifiedS",
+            "columnName": "version_modified_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "versionModifiedNano",
+            "columnName": "version_modified_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "clientVersion",
+            "columnName": "client_version",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rawExerciseType",
+            "columnName": "raw_exercise_type",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "retainedMetrics",
+            "columnName": "retained_metrics",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confirmedAtS",
+            "columnName": "confirmed_at_s",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "confirmedAtNano",
+            "columnName": "confirmed_at_nano",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "source_id",
+            "external_id"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "workout_session",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "source_id",
+              "external_id"
+            ],
+            "referencedColumns": [
+              "source_id",
+              "external_id"
+            ]
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'fce80230b6a44f17e68164a1e8bd9e74')"
+    ]
+  }
+}

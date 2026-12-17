@@ -1,0 +1,50 @@
+# Material de trabajo privado (APK, referencias, análisis y especificaciones)
+/ignore/
+
+# Puntos de entrada privados y configuración de REA para esta máquina
+/AGENTS.md
+/CLAUDE.md
+/.codex/config.toml
+/.mcp.json
+
+# Paquetes, capturas, datos locales y firma
+*.apk
+*.apkm
+*.apks
+*.aab
+*.xapk
+*.pcap
+*.pcapng
+*.btsnoop
+btsnoop_hci.log*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+!.env.example
+keystore.properties
+secrets.properties
+local.properties
+
+# Android Studio, Kotlin y Gradle
+.idea/
+*.iml
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Herramientas locales
+.venv/
+__pycache__/
+node_modules/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

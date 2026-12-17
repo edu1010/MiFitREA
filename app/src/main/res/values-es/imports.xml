@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_title">Revisar importación</string>
+    <string name="import_intro">Entrenamientos de Mi Fitness leídos a través de Health Connect. Elige los que quieras conservar. No se identifica el dispositivo que los registró.</string>
+    <string name="import_local_only">No se guarda nada hasta que confirmes. Los entrenamientos elegidos se almacenan solo en este teléfono.</string>
+    <string name="import_no_coordinates">No se importan las coordenadas de las rutas.</string>
+    <plurals name="import_skipped">
+        <item quantity="one">Se ha omitido %1$d registro de otra app.</item>
+        <item quantity="many">Se han omitido %1$d registros de otras apps.</item>
+        <item quantity="other">Se han omitido %1$d registros de otras apps.</item>
+    </plurals>
+    <plurals name="import_rejected">
+        <item quantity="one">Se ha rechazado %1$d registro no válido, que no aparece en la lista.</item>
+        <item quantity="many">Se han rechazado %1$d registros no válidos, que no aparecen en la lista.</item>
+        <item quantity="other">Se han rechazado %1$d registros no válidos, que no aparecen en la lista.</item>
+    </plurals>
+    <string name="import_empty">No hay entrenamientos que revisar.</string>
+    <string name="import_selected">Seleccionado</string>
+    <string name="import_not_selected">No seleccionado</string>
+    <string name="import_blocked_route">No se puede importar: contiene coordenadas de ruta.</string>
+    <string name="import_blocked_origin">No se puede importar: su origen no está validado como Mi Fitness.</string>
+    <string name="import_time_range">De %1$s a %2$s</string>
+    <string name="import_time_range_next_day">De %1$s al %2$s, %3$s</string>
+    <string name="import_zone">Zona horaria: %1$s</string>
+    <string name="import_zone_assumed">El origen no registró zona horaria. Se supone %1$s.</string>
+    <string name="import_elapsed">Tiempo transcurrido: %1$s</string>
+    <string name="import_active">Tiempo activo: %1$s</string>
+    <string name="import_distance">Distancia: %1$s</string>
+    <string name="import_provenance">Origen: Mi Fitness, a través de %1$s</string>
+    <string name="import_partial">Datos incompletos: no ha llegado parte de la información esperada.</string>
+    <string name="import_note_not_granted">No leído por falta de permiso: %1$s.</string>
+    <string name="import_note_unreliable">Excluido porque los registros se solapan o exceden el entrenamiento: %1$s.</string>
+    <string name="import_note_conflicting">Lecturas incompletas, se han excluido valores contradictorios: %1$s.</string>
+    <string name="import_note_energy">Los valores de energía son incoherentes y se han excluido.</string>
+    <string name="import_note_pauses">No se han podido leer las pausas.</string>
+    <string name="import_note_laps">Se han excluido algunas vueltas.</string>
+    <string name="import_note_sport_unmapped">No se reconoce el tipo de actividad.</string>
+    <string name="import_note_sport_from_route">Clasificado como caminata al aire libre porque el origen tiene ruta.</string>
+    <string name="import_note_route_excluded">Las coordenadas de la ruta quedan excluidas de este entrenamiento.</string>
+    <string name="import_metric_distance">distancia</string>
+    <string name="import_metric_steps">pasos</string>
+    <string name="import_metric_active_energy">energía activa</string>
+    <string name="import_metric_total_energy">energía total</string>
+    <string name="import_metric_heart_rate">frecuencia cardiaca</string>
+    <string name="import_metric_speed">velocidad</string>
+    <string name="import_selection_count">Seleccionados: %1$d de %2$d</string>
+    <string name="import_saving">Guardando…</string>
+    <string name="import_confirm">Importar seleccionados (%1$d)</string>
+    <string name="import_cancel">Cancelar</string>
+    <string name="import_blocked_invalid">No se puede importar: sus datos no son válidos para la importación.</string>
+    <string name="import_refused_mixed">Este lote mezcla datos de varias apps, así que se rechaza entero. Solo se pueden importar datos de Mi Fitness, por separado.</string>
+    <string name="import_refused_origin">Este lote procede de una app distinta de Mi Fitness, así que se rechaza entero.</string>
+    <string name="import_refused_nothing_saved">No se ha guardado nada.</string>
+</resources>

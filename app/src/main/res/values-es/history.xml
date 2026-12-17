@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_all_months">Todos los meses</string>
+    <string name="history_one_month">Un mes</string>
+    <string name="history_previous_month">Mes anterior</string>
+    <string name="history_next_month">Mes siguiente</string>
+    <string name="history_period_empty">No hay actividad en este periodo.</string>
+    <string name="history_go_latest">Ir al último mes con actividad</string>
+    <string name="history_see_all">Ver todos los meses</string>
+    <string name="history_summary">Resumen</string>
+    <plurals name="history_workouts">
+        <item quantity="one">%1$d entrenamiento</item>
+        <item quantity="many">%1$d de entrenamientos</item>
+        <item quantity="other">%1$d entrenamientos</item>
+    </plurals>
+    <string name="history_incomplete">Total incompleto. Entrenamientos con dato: %1$d/%2$d</string>
+    <string name="history_by_sport">Por deporte · las barras reparten el número de entrenamientos, no el tiempo</string>
+    <string name="history_active_incomplete">%1$s activos (incompleto)</string>
+    <string name="history_active_missing">tiempo activo no disponible</string>
+    <string name="history_activity">Actividad por día</string>
+    <string name="history_chart_description">Gráfica de tiempo activo de %1$s. Días con entrenamientos: %2$d de %3$d.</string>
+    <string name="history_chart_longest">Tiempo activo por día. Barra más alta: %1$s.</string>
+    <string name="history_chart_missing">Una marca hueca indica un entrenamiento sin tiempo activo registrado.</string>
+    <string name="history_show_days">Ver días como texto</string>
+    <string name="history_hide_days">Ocultar días como texto</string>
+    <string name="history_day_line">%1$s: %2$s, %3$s</string>
+</resources>
