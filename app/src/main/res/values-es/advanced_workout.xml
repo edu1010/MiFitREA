@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="advanced_section_cadence">Cadencia</string>
+    <string name="advanced_cadence">Cadencia</string>
+    <string name="advanced_cadence_axis">Cadencia (pasos por minuto)</string>
+    <string name="advanced_cadence_empty">Este entrenamiento no tiene muestras de cadencia.</string>
+
+    <string name="advanced_section_pace">Ritmo</string>
+    <string name="advanced_section_speed">Velocidad</string>
+    <string name="advanced_pace">Ritmo</string>
+    <string name="advanced_pace_axis">Ritmo (min/km), el más rápido arriba</string>
+    <string name="advanced_pace_note">El ritmo se calcula a partir de las muestras de velocidad registradas. Se omiten los momentos por debajo de 0,5 m/s, como estar parado.</string>
+    <string name="advanced_speed">Velocidad</string>
+    <string name="advanced_speed_axis">Velocidad (km/h)</string>
+    <string name="advanced_speed_empty">Este entrenamiento no tiene muestras de velocidad. No se deducen de la ruta ni de la distancia.</string>
+    <string name="advanced_unit_kmh">%1$s km/h</string>
+    <string name="advanced_unit_m">%1$s m</string>
+
+    <string name="advanced_section_altitude">Altitud</string>
+    <string name="advanced_altitude">Altitud</string>
+    <string name="advanced_altitude_axis">Altitud (m)</string>
+    <string name="advanced_altitude_empty">Este entrenamiento no tiene muestras de altitud.</string>
+    <string name="advanced_altitude_note">Se muestra tal como se registró. El origen no indica cómo se midió la altitud.</string>
+
+    <string name="advanced_summary">%1$s de %2$s a %3$s: valores entre %4$s y %5$s; %6$s en %7$s. Los datos que faltan se dejan en blanco.</string>
+    <string name="advanced_summary_isolated">%1$s de %2$s a %3$s: valores entre %4$s y %5$s; %6$s, sin unir entre sí.</string>
+    <string name="advanced_point">%1$s: %2$s.</string>
+    <string name="advanced_segment">Tramo %1$d: de %2$s a %3$s, de %4$s a %5$s, %6$s.</string>
+
+    <string name="advanced_section_interruptions">Interrupciones</string>
+    <string name="advanced_interruptions_unknown">No se registraron las pausas, así que solo se pueden mostrar los huecos de muestras.</string>
+    <string name="advanced_interruptions_none">No se registró ninguna pausa ni ningún hueco de muestras.</string>
+    <string name="advanced_legend_pause">Pausa</string>
+    <string name="advanced_legend_gap">Sin muestras</string>
+    <plurals name="advanced_pauses_summary">
+        <item quantity="one">%1$d pausa, %2$s en total.</item>
+        <item quantity="many">%1$d pausas, %2$s en total.</item>
+        <item quantity="other">%1$d pausas, %2$s en total.</item>
+    </plurals>
+    <plurals name="advanced_gaps_summary">
+        <item quantity="one">%1$d tramo sin muestras que ninguna pausa explica.</item>
+        <item quantity="many">%1$d tramos sin muestras que ninguna pausa explica.</item>
+        <item quantity="other">%1$d tramos sin muestras que ninguna pausa explica.</item>
+    </plurals>
+    <string name="advanced_gap_line">Sin muestras de %1$s a %2$s (%3$s): %4$s.</string>
+    <string name="advanced_series_heart_rate">frecuencia cardiaca</string>
+    <string name="advanced_series_cadence">cadencia</string>
+    <string name="advanced_series_speed">velocidad</string>
+    <string name="advanced_series_steps">pasos</string>
+    <string name="advanced_series_altitude">altitud</string>
+
+    <string name="advanced_section_effort">Esfuerzo percibido</string>
+    <string name="advanced_effort_intro">Valora lo duro que te resultó este entrenamiento, de 0 a 10. Es tu propia valoración.</string>
+    <string name="advanced_effort_option">%1$d de %2$d, %3$s</string>
+    <string name="advanced_effort_none">Aún sin valoración.</string>
+    <string name="advanced_effort_value">Tu valoración: %1$d de %2$d, %3$s</string>
+    <string name="advanced_effort_failed">No se pudo guardar la valoración. Se conserva el valor anterior.</string>
+    <string name="advanced_effort_clear">Borrar valoración</string>
+    <string name="advanced_effort_local">Se guarda solo en este teléfono. No se envía a ningún sitio.</string>
+    <string-array name="advanced_effort_levels">
+        <item>Nada en absoluto</item>
+        <item>Muy fácil</item>
+        <item>Fácil</item>
+        <item>Moderado</item>
+        <item>Algo duro</item>
+        <item>Duro</item>
+        <item>Bastante duro</item>
+        <item>Muy duro</item>
+        <item>Muy, muy duro</item>
+        <item>Casi máximo</item>
+        <item>Máximo</item>
+    </string-array>
+
+    <string name="advanced_details_show">Ver datos como texto</string>
+    <string name="advanced_details_hide">Ocultar texto de datos</string>
+    <string name="advanced_section_missing">Otras métricas avanzadas</string>
+    <string name="advanced_stride">Longitud de zancada</string>
+    <string name="advanced_load">Carga de entrenamiento</string>
+    <string name="advanced_recovery">Tiempo de recuperación</string>
+    <string name="advanced_missing_note">Este origen no proporciona estas cifras. No se estiman ni se muestran como cero.</string>
+</resources>

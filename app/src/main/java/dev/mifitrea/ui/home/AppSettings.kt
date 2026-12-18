@@ -75,7 +75,7 @@ internal fun AppSettings(
             SettingsSection(R.string.home_language) {
                 val manager = context.getSystemService(LocaleManager::class.java)
                 val current = manager?.applicationLocales?.get(0)?.language
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     listOf("" to R.string.home_auto, "es" to R.string.home_es, "en" to R.string.home_en).forEach { (tag, id) ->
                         FilterChip(
                             selected = tag == current.orEmpty(),

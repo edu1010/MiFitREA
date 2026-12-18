@@ -60,6 +60,8 @@ fun ScaleScreen(
     onDemo: (Boolean) -> Unit,
     onManual: (Double, Double?) -> Unit,
     modifier: Modifier = Modifier,
+    onScan: (() -> Unit)? = null,
+    manualSaveFailed: Boolean = false,
 ) {
     val context = LocalContext.current
     val settings: ScaleSettings = remember { PreferencesScaleSettings(context) }
@@ -74,6 +76,10 @@ fun ScaleScreen(
     var anchorText by rememberSaveable { mutableStateOf<String?>(null) }
     var baseline by rememberSaveable { mutableStateOf<String?>(null) }
     var lastDemo by rememberSaveable { mutableStateOf(demo) }
+
+    LaunchedEffect(manualSaveFailed) {
+        if (manualSaveFailed) baseline = null
+    }
 
     LaunchedEffect(demo) {
         if (lastDemo != demo) {
@@ -151,7 +157,7 @@ fun ScaleScreen(
             }
             Routes.GUIDE -> ScaleFrame(stringResource(R.string.scale_title_guide), demo, onBack) { guideItems() }
             else -> ScaleFrame(stringResource(R.string.scale_title_home), demo, null) {
-                homeItems(visible, unit, demo, onDemo, openReport, push)
+                homeItems(visible, unit, demo, onDemo, openReport, push, onScan)
             }
         }
     }
@@ -174,11 +180,17 @@ private fun LazyListScope.homeItems(
     onDemo: (Boolean) -> Unit,
     onOpenReading: (ScaleReading) -> Unit,
     push: (String) -> Unit,
+    onScan: (() -> Unit)?,
 ) {
     item(key = "connection") {
         ScaleCard(stringResource(R.string.scale_device_title)) {
-            Text(stringResource(R.string.scale_connection_pending), style = MaterialTheme.typography.titleSmall)
-            Text(stringResource(R.string.scale_connection_body), style = MaterialTheme.typography.bodyMedium)
+            if (onScan != null && !demo) {
+                Text(stringResource(R.string.scan_intro), style = MaterialTheme.typography.bodyMedium)
+                ActionButton(R.string.scan_title, onClick = onScan)
+            } else {
+                Text(stringResource(R.string.scale_connection_pending), style = MaterialTheme.typography.titleSmall)
+                Text(stringResource(R.string.scale_connection_body), style = MaterialTheme.typography.bodyMedium)
+            }
         }
     }
     item(key = "demo-switch") {

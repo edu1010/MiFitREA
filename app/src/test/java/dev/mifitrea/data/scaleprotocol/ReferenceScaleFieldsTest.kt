@@ -54,8 +54,11 @@ class ReferenceScaleFieldsTest {
     @Test fun decodificador_no_interpreta_bytes_sin_trama_verificada() {
         // Bytes arbitrarios de prueba, no capturados de ningún aparato.
         val r = ScaleFrameDecoder.decode(S400_MODEL, byteArrayOf(0x01, 0x02, 0x03))
-        assertEquals(ScaleFrameResult.NotVerified("yunmai.scales.ms104"), r)
-        assertEquals(ScaleFrameResult.NotVerified(S400_MODEL), ScaleFrameDecoder.decode(S400_MODEL, ByteArray(0)))
+        val candidate = ScaleFrameDecoder.S400_MIBEACON_CANDIDATE
+        assertEquals(ScaleFrameResult.NotVerified("yunmai.scales.ms104", candidate), r)
+        assertEquals(ScaleFrameResult.NotVerified(S400_MODEL, candidate), ScaleFrameDecoder.decode(S400_MODEL, ByteArray(0)))
+        assertEquals(PublicFormatStatus.PUBLIC_FORMAT_UNVERIFIED_ON_DEVICE, candidate.status)
+        assertEquals(ScaleFrameResult.NotVerified("yunmai.scales.ms3001"), ScaleFrameDecoder.decode("yunmai.scales.ms3001", ByteArray(0)))
     }
 
     @Test(expected = IllegalArgumentException::class)

@@ -3,16 +3,19 @@ package dev.mifitrea.data.scaleprotocol
 import dev.mifitrea.domain.scale.ScaleMetric
 
 /*
- * Lo que se sabe hoy de la pesada de la S400 (modelo yunmai.scales.ms104), separado de lo que falta.
+ * Catálogo del modelo de resultado de pesada de la app de referencia (WeightResult, base 3.60.0i).
  *
- * No hay ninguna trama Bluetooth verificada. Este paquete no decodifica bytes: sólo cataloga los campos del
- * modelo de resultado de la app de referencia, tal como aparecen en sus metadatos, y declara qué ScaleMetric
- * podría corresponder a cada uno y con qué grado de confianza. Ese modelo es posterior a la comunicación con
- * el aparato, no se ha asociado a ms104 y no indica qué campos manda la báscula y cuáles se calculan.
+ * Corrección de la ronda 2: ese modelo, con 12 impedancias y medidas segmentarias, pertenece a la báscula de ocho
+ * electrodos yunmai.scales.ms3001 (ruta ElectronicScaleCmdHelperImpl / isEightScale), NO a la S400. Se conserva sólo
+ * como referencia de nombres de indicadores. La pesada de la S400 se lee del objeto MiBeacon 0x6E16
+ * (S400ObjectReader), cuyo formato procede de fuentes públicas y aún no se ha contrastado con ms104.
  */
 
-/** Modelo confirmado en la unidad del usuario. No equivale a ms103 ni a ms3001. */
+/** Modelo de la unidad del usuario (Xiaomi Home). El formato 0x6E16 no está verificado con él. No equivale a ms103. */
 const val S400_MODEL = "yunmai.scales.ms104"
+
+/** Modelo al que pertenece el catálogo [ReferenceScaleFields] (báscula de ocho electrodos), distinto de la S400. */
+const val REFERENCE_RESULT_MODEL = "yunmai.scales.ms3001"
 
 /** Grado de apoyo para relacionar un campo de referencia con una métrica propia. */
 enum class MappingConfidence {
@@ -26,8 +29,8 @@ enum class MappingConfidence {
 enum class DeclaredType { FLOAT, INT, LONG, SHORT, BYTE, STRING }
 
 /**
- * Campo del modelo de resultado de pesada de la referencia (clase WeightResult del módulo de báscula de la app de
- * referencia, base 3.60.0i). [candidate] null = sin correspondencia propuesta.
+ * Campo del modelo de resultado de pesada de [REFERENCE_RESULT_MODEL] (clase WeightResult de la app de referencia,
+ * base 3.60.0i). [candidate] null = sin correspondencia propuesta. No describe lo que envía la S400.
  */
 data class ReferenceField(
     val name: String,
@@ -106,19 +109,46 @@ object ReferenceScaleFields {
     fun byName(name: String): ReferenceField? = fields.firstOrNull { it.name == name }
 }
 
+/**
+ * Estado de un formato descrito públicamente para un modelo. Que exista código para decodificarlo no significa que
+ * la unidad del usuario lo emita.
+ */
+enum class PublicFormatStatus {
+    /** Formato publicado por terceros; todavía sin una trama de este aparato contrastada con su pesada. */
+    PUBLIC_FORMAT_UNVERIFIED_ON_DEVICE,
+}
+
+/** Formato candidato para un modelo, con su estado y de dónde sale. */
+data class PublicFormatCandidate(
+    val name: String,
+    val status: PublicFormatStatus,
+    val sources: List<String>,
+)
+
 /** Resultado de intentar interpretar una carga útil de báscula. */
 sealed interface ScaleFrameResult {
-    /** No existe disposición verificada para este modelo: no se interpreta ningún byte. */
-    data class NotVerified(val model: String) : ScaleFrameResult
+    /**
+     * No existe disposición verificada para este modelo: no se interpreta ningún byte. [publicCandidate] indica si
+     * hay un formato público aún sin verificar en este aparato (para ms104, el anuncio MiBeacon 0x6E16).
+     */
+    data class NotVerified(val model: String, val publicCandidate: PublicFormatCandidate? = null) : ScaleFrameResult
 }
 
 /**
  * Punto de entrada para la futura decodificación de la pesada. Mientras no haya una trama de ms104 capturada y
- * contrastada con su pesada, siempre responde NotVerified y no inspecciona el contenido.
+ * contrastada con su pesada, siempre responde NotVerified y no inspecciona el contenido. Los decodificadores de
+ * MiBeacon y del objeto 0x6E16 existen aparte y sólo deben usarse en modo de diagnóstico hasta esa comprobación.
  */
 object ScaleFrameDecoder {
+
+    val S400_MIBEACON_CANDIDATE = PublicFormatCandidate(
+        name = "MiBeacon v5 cifrado, objeto 0x6E16",
+        status = PublicFormatStatus.PUBLIC_FORMAT_UNVERIFIED_ON_DEVICE,
+        sources = listOf("ESPHome xiaomi_body_scale", "Bluetooth-Devices/xiaomi-ble parser.py"),
+    )
+
     fun decode(model: String, payload: ByteArray): ScaleFrameResult {
         require(model.isNotBlank()) { "modelo vacío" }
-        return ScaleFrameResult.NotVerified(model)
+        return ScaleFrameResult.NotVerified(model, if (model == S400_MODEL) S400_MIBEACON_CANDIDATE else null)
     }
 }

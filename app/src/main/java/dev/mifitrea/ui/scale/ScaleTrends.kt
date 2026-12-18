@@ -40,6 +40,8 @@ import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
@@ -233,6 +235,7 @@ internal fun LazyListScope.trendItems(
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Period.entries.forEach { entry ->
                     FilterChip(
+                        modifier = Modifier.semantics { role = Role.RadioButton },
                         selected = entry == period,
                         onClick = { onPeriod(entry) },
                         label = { Text(stringResource(periodLabel(entry))) },
@@ -260,6 +263,7 @@ internal fun LazyListScope.trendItems(
             Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 TrendMetrics.forEach { entry ->
                     FilterChip(
+                        modifier = Modifier.semantics { role = Role.RadioButton },
                         selected = entry == metric,
                         onClick = { onMetric(entry) },
                         label = { Text(metricName(entry)) },
@@ -369,8 +373,9 @@ internal fun LazyListScope.recordItems(
 @Composable
 private fun RecordRow(reading: ScaleReading, unit: WeightUnit, onOpen: (ScaleReading) -> Unit) {
     val locale = scaleLocale()
-    ScaleCard(null, Modifier.clickable(role = Role.Button) { onOpen(reading) }) {
-        Column(Modifier.semantics(mergeDescendants = true) {}) {
+    val day = formatDay(reading.localDate, locale)
+    ScaleCard(null, Modifier.semantics { stateDescription = day }.clickable(role = Role.Button) { onOpen(reading) }) {
+        Column {
             Text(
                 "${formatClockTime(reading.at, reading.zone, locale)} · ${valueTextOf(ScaleMetric.WEIGHT, reading.weightKg(), unit)}",
                 style = MaterialTheme.typography.titleMedium,

@@ -70,6 +70,7 @@ internal fun WorkoutDetail(
             PausesCard(session)
             if (session.laps.isNotEmpty()) LapsCard(session)
             HeartRateCard(session)
+            AdvancedWorkoutSection(session)
             RouteCard(session)
             OriginCard(session, duplicates)
         }

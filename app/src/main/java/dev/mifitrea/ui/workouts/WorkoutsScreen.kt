@@ -35,6 +35,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -446,12 +448,14 @@ private fun SportFilter(sports: List<Sport>, selected: Sport?, onSelect: (Sport?
     if (sports.size < 2) return
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         FilterChip(
+            modifier = Modifier.semantics { role = Role.RadioButton },
             selected = selected == null,
             onClick = { onSelect(null) },
             label = { Text(stringResource(R.string.workout_filter_all)) },
         )
         sports.forEach { sport ->
             FilterChip(
+                modifier = Modifier.semantics { role = Role.RadioButton },
                 selected = selected == sport,
                 onClick = { onSelect(sport) },
                 label = { Text(sportName(sport)) },

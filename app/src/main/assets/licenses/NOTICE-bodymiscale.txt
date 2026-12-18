@@ -1,0 +1,10 @@
+Fórmulas de composición corporal de la S400 / S400 body-composition formulas
+
+Fuente / Source: bodymiscale, https://github.com/dckiller51/bodymiscale
+  custom_components/bodymiscale/metrics/xiaomi_home.py (RX14, issue #474)
+Licencia / License: Apache License, Version 2.0 (apache-2.0.txt)
+
+MiFitREA reescribe estas fórmulas en Kotlin con estructura propia y las identifica en la app como
+"S400_FIRMWARE_PORT". No están verificadas con la báscula del usuario.
+MiFitREA rewrites these formulas in Kotlin with its own structure and labels them "S400_FIRMWARE_PORT".
+They have not been verified against the user's scale.

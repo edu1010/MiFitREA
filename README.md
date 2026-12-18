@@ -4,7 +4,7 @@ MiFitREA is an independent Android project that aims to bring the **Xiaomi Smart
 
 Today, you might check a walk in Mi Fitness and your latest weigh-in in Xiaomi Home. We're building a shared **Health** view so you can compare your weight and activity over the same weeks, then tap any entry to see when it was recorded and which device supplied it.
 
-> **Current status — Bluetooth connection check and manual workout import.** MiFitREA can check the link to a paired Smart Band 10. On Android 14 or newer, you can review and save workouts that Mi Fitness shares with Health Connect. Direct workout downloads remain under investigation. A separate demo uses two simulated workouts.
+> **Version 0.5.0 · experimental build.** Check the Smart Band 10 connection, review workouts from Health Connect on Android 14 or newer, log weight and browse trends. Direct workout downloads remain under investigation. Watch faces and device preferences stay on the phone.
 
 ## What we're building
 
@@ -38,6 +38,14 @@ The experimental workout decoders accept reassembled sport records and reports. 
 
 An empty preview means MiFitREA found no eligible records in the window. Check whether Mi Fitness shares workouts with Health Connect. This flow cannot force an export or verify which band recorded a session. It reads no routes and runs only on request. After a real import, the history hides demo sessions to keep them out of totals.
 
+## Weigh-ins
+
+The S400 tab supports manual entry, optional BMI, kg and lb, a target, a report with 25 possible indicators and daily, weekly and monthly trends. Missing fields remain empty. Demo weigh-ins stay separate from saved readings.
+
+On Android 12 or later, **Listen for my S400** offers a foreground test with your scale's Bluetooth address. Grant Nearby devices, enter the address and start a 45-second scan. A blank key checks for a MiBeacon signal only. That check cannot establish identity or read measurements. The app does not connect to the scale or change its pairing.
+
+If you already have your own scale's BLE key, you can enter it locally for one scan. Do not send it to anyone. The experimental reader checks the message and clock, requires a supported product and offers a preview. Save only a result you recognize. With both impedances you can opt into estimates using a temporary profile. The app stores confirmed values and marks estimates. It does not save the key, address, impedance readings or profile inputs. The format and estimates still need comparison with a physical S400. See [NOTICE](NOTICE) for attribution.
+
 ## Try the demo
 
 1. Open **Workouts** and tap **Sync demo**.
@@ -49,7 +57,7 @@ An empty preview means MiFitREA found no eligible records in the window. Check w
 
 MiFitREA is designed for one person per installation. The app stores confirmed workouts locally in Room. The [Android manifest](app/src/main/AndroidManifest.xml) excludes Internet and network state permissions and disables automatic backups. MiFitREA only requests read access to Health Connect. Revoking access or removing an original record does not delete saved copies. Clearing app storage or uninstalling MiFitREA removes local history. Mi Fitness manages its own data and network settings separately.
 
-Sharing will be off by default. If you choose to export data, the receiving app may keep a copy or sync it to its own cloud service.
+Settings can export a JSON summary of saved workouts and weigh-ins to a destination you select. Routes, device identifiers, demo records and sample streams are excluded. Choose a local folder to avoid cloud sync.
 
 ## Build and test
 

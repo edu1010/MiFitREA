@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="advanced_section_cadence">Cadence</string>
+    <string name="advanced_cadence">Cadence</string>
+    <string name="advanced_cadence_axis">Cadence (steps per minute)</string>
+    <string name="advanced_cadence_empty">No cadence samples in this workout.</string>
+
+    <string name="advanced_section_pace">Pace</string>
+    <string name="advanced_section_speed">Speed</string>
+    <string name="advanced_pace">Pace</string>
+    <string name="advanced_pace_axis">Pace (min/km), faster at the top</string>
+    <string name="advanced_pace_note">Pace is calculated from the recorded speed samples. Moments below 0.5 m/s, such as standing still, are left out.</string>
+    <string name="advanced_speed">Speed</string>
+    <string name="advanced_speed_axis">Speed (km/h)</string>
+    <string name="advanced_speed_empty">No speed samples in this workout. They are not derived from the route or the distance.</string>
+    <string name="advanced_unit_kmh">%1$s km/h</string>
+    <string name="advanced_unit_m">%1$s m</string>
+
+    <string name="advanced_section_altitude">Altitude</string>
+    <string name="advanced_altitude">Altitude</string>
+    <string name="advanced_altitude_axis">Altitude (m)</string>
+    <string name="advanced_altitude_empty">No altitude samples in this workout.</string>
+    <string name="advanced_altitude_note">Shown as recorded. The source does not say how the altitude was measured.</string>
+
+    <string name="advanced_summary">%1$s from %2$s to %3$s: values between %4$s and %5$s; %6$s in %7$s. Missing data is left blank.</string>
+    <string name="advanced_summary_isolated">%1$s from %2$s to %3$s: values between %4$s and %5$s; %6$s, not joined to each other.</string>
+    <string name="advanced_point">%1$s: %2$s.</string>
+    <string name="advanced_segment">Segment %1$d: %2$s to %3$s, %4$s to %5$s, %6$s.</string>
+
+    <string name="advanced_section_interruptions">Interruptions</string>
+    <string name="advanced_interruptions_unknown">Pauses were not recorded, so only gaps in the samples can be shown.</string>
+    <string name="advanced_interruptions_none">No pauses and no gaps in the samples were recorded.</string>
+    <string name="advanced_legend_pause">Pause</string>
+    <string name="advanced_legend_gap">No samples</string>
+    <plurals name="advanced_pauses_summary">
+        <item quantity="one">%1$d pause, %2$s in total.</item>
+        <item quantity="other">%1$d pauses, %2$s in total.</item>
+    </plurals>
+    <plurals name="advanced_gaps_summary">
+        <item quantity="one">%1$d stretch without samples that no pause explains.</item>
+        <item quantity="other">%1$d stretches without samples that no pause explains.</item>
+    </plurals>
+    <string name="advanced_gap_line">No samples from %1$s to %2$s (%3$s): %4$s.</string>
+    <string name="advanced_series_heart_rate">heart rate</string>
+    <string name="advanced_series_cadence">cadence</string>
+    <string name="advanced_series_speed">speed</string>
+    <string name="advanced_series_steps">steps</string>
+    <string name="advanced_series_altitude">altitude</string>
+
+    <string name="advanced_section_effort">Perceived effort</string>
+    <string name="advanced_effort_intro">Rate how hard this workout felt, from 0 to 10. It is your own rating.</string>
+    <string name="advanced_effort_option">%1$d of %2$d, %3$s</string>
+    <string name="advanced_effort_none">No rating yet.</string>
+    <string name="advanced_effort_value">Your rating: %1$d of %2$d, %3$s</string>
+    <string name="advanced_effort_failed">The rating could not be saved. The previous value was kept.</string>
+    <string name="advanced_effort_clear">Clear rating</string>
+    <string name="advanced_effort_local">Saved only on this phone. It is never sent anywhere.</string>
+    <string-array name="advanced_effort_levels">
+        <item>Nothing at all</item>
+        <item>Very easy</item>
+        <item>Easy</item>
+        <item>Moderate</item>
+        <item>Somewhat hard</item>
+        <item>Hard</item>
+        <item>Quite hard</item>
+        <item>Very hard</item>
+        <item>Very, very hard</item>
+        <item>Almost maximal</item>
+        <item>Maximal</item>
+    </string-array>
+
+    <string name="advanced_details_show">Show data as text</string>
+    <string name="advanced_details_hide">Hide data text</string>
+    <string name="advanced_section_missing">Other advanced metrics</string>
+    <string name="advanced_stride">Stride length</string>
+    <string name="advanced_load">Training load</string>
+    <string name="advanced_recovery">Recovery time</string>
+    <string name="advanced_missing_note">This source does not provide these figures. They are not estimated and not shown as zero.</string>
+</resources>

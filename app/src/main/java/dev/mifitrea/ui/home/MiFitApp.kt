@@ -28,6 +28,7 @@ import dev.mifitrea.ui.flow.WorkoutsViewModel
 import dev.mifitrea.ui.health.HealthScreen
 import dev.mifitrea.ui.importflow.ImportRoute
 import dev.mifitrea.ui.scale.ScaleScreen
+import dev.mifitrea.ui.scale.ScaleScanScreen
 import java.time.LocalDate
 import java.time.ZoneId
 
@@ -55,10 +56,15 @@ internal fun MiFitApp(store: RoomWorkoutStore) {
     var tab by rememberSaveable { mutableStateOf(Tab.TRAINING) }
     var sync by rememberSaveable { mutableStateOf(false) }
     var faces by rememberSaveable { mutableStateOf(false) }
+    var scan by remember { mutableStateOf(false) }
     val openSync = { sync = true }
     val training = { tab = Tab.TRAINING }
     val openScale = { tab = Tab.SCALE }
-    BackHandler(enabled = tab != Tab.TRAINING && !sync && !faces, onBack = training)
+    BackHandler(enabled = tab != Tab.TRAINING && !sync && !faces && !scan, onBack = training)
+    if (scan) {
+        ScaleScanScreen(onExit = { scan = false }, save = { ScaleStore.open(context).save(it) })
+        return
+    }
     if (sync) {
         ImportRoute(store) {
             sync = false
@@ -102,7 +108,8 @@ internal fun MiFitApp(store: RoomWorkoutStore) {
                             val rows = if (data.demo) remember {
                                 ScaleDemo.readings(LocalDate.now(), ZoneId.systemDefault())
                             } else data.history
-                            ScaleScreen(rows, data.demo, scale::demo, scale::add, Modifier.weight(1f))
+                            ScaleScreen(rows, data.demo, scale::demo, scale::add, Modifier.weight(1f),
+                                onScan = { scan = true }, manualSaveFailed = data.writeFailed)
                         }
                         Tab.SETTINGS -> AppSettings(
                             openSync, activity.sessions.filter { it.source.provenance != Provenance.DEMO && it.isCanonical },

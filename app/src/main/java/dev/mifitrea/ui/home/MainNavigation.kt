@@ -13,18 +13,26 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 
 @Composable
 internal fun MainNavigation(tab: Tab, select: (Tab) -> Unit) {
+    val config = LocalConfiguration.current
+    val compact = config.screenWidthDp / config.fontScale < 300f
     NavigationBar(windowInsets = WindowInsets(0, 0, 0, 0)) {
         Tab.entries.forEach { item ->
+            val name = stringResource(item.title)
             NavigationBarItem(
-                modifier = Modifier.testTag("tab_${item.name}"),
+                modifier = Modifier.testTag("tab_${item.name}").semantics {
+                    if (compact) contentDescription = name
+                },
                 selected = item == tab, onClick = { select(item) },
-                label = { Text(stringResource(item.title), maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                label = if (compact) null else ({ Text(name, maxLines = 1, overflow = TextOverflow.Ellipsis) }),
                 icon = { TabIcon(item) },
                 colors = NavigationBarItemDefaults.colors(
                     indicatorColor = MaterialTheme.colorScheme.primaryContainer,

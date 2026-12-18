@@ -16,11 +16,11 @@
     <string name="scale_title_guide">Scale guide</string>
     <string name="scale_device_title">Xiaomi Body Composition Scale S400</string>
     <string name="scale_connection_pending">Bluetooth pending</string>
-    <string name="scale_connection_body">This app does not connect to the scale yet. Only readings saved on this phone are shown, so nothing here proves the scale is on, nearby or paired.</string>
+    <string name="scale_connection_body">Listening for weigh-ins is disabled here. Saved history cannot tell you if the scale is nearby.</string>
     <string name="scale_demo_switch">Show DEMO examples</string>
     <string name="scale_demo_switch_body">Invented readings to explore the screens. They are never mixed with real ones and are not stored.</string>
     <string name="scale_empty_title">No weighings yet</string>
-    <string name="scale_empty_body">Add a weighing by hand, or turn on the DEMO examples to explore the screens. Reading the scale over Bluetooth is not available yet.</string>
+    <string name="scale_empty_body">Add a weigh-in by hand or turn on DEMO examples to explore the report.</string>
     <string name="scale_latest_title">Latest weighing</string>
     <string name="scale_since_previous">%1$s since the weighing of %2$s</string>
     <string name="scale_no_previous">No earlier weighing to compare with.</string>
@@ -38,7 +38,7 @@
     <string name="scale_modes_title">Special modes</string>
     <string name="scale_modes_intro">These modes need the scale itself. They cannot be started from this app yet, and nothing is simulated.</string>
     <string name="scale_mode_measure">Measurement</string>
-    <string name="scale_mode_measure_body">Weighing and body composition on the scale. Needs a Bluetooth connection, not available yet.</string>
+    <string name="scale_mode_measure_body">Start a measurement on the scale. The experimental listener only receives live weigh-in advertisements.</string>
     <string name="scale_mode_baby">Baby mode</string>
     <string name="scale_mode_baby_body">Weighing an adult holding a baby. Needs the scale; not available yet.</string>
     <string name="scale_mode_balance">Balance</string>
@@ -46,7 +46,7 @@
     <string name="scale_mode_visitors">Visitors</string>
     <string name="scale_mode_visitors_body">This app has one profile per installation, so other people\'s weighings are not imported.</string>
     <string name="scale_mode_offline">Weighings made without a connection</string>
-    <string name="scale_mode_offline_body">The scale may keep readings until they are collected. Collecting them needs Bluetooth, not available yet.</string>
+    <string name="scale_mode_offline_body">Reading earlier weigh-ins stored on the scale is still pending.</string>
     <string name="scale_report_count">%1$d of %2$d indicators available</string>
     <string name="scale_report_disclaimer">Estimates from the scale or the app, not a medical diagnosis.</string>
     <string name="scale_group_main">Main</string>
@@ -70,7 +70,7 @@
     <string name="scale_bmi_obese_range">Obesity: 30 or more</string>
     <string name="scale_bmi_note">General limits for adults. They do not apply to children, and BMI does not tell fat from muscle.</string>
     <string name="scale_fat_bands_title">Fat ranges</string>
-    <string name="scale_fat_bands_body">Healthy fat ranges depend on age and sex, which this app does not know. No band is shown rather than a wrong one.</string>
+    <string name="scale_fat_bands_body">There are no verified reference ranges for this report.</string>
     <string name="scale_trend_title">Evolution</string>
     <string name="scale_trend_none">No readings of this indicator.</string>
     <string name="scale_chart_summary">%1$s: %2$s, lowest %3$s, highest %4$s.</string>
@@ -149,11 +149,11 @@
     <string name="scale_faq_unclaimed_q">What are unclaimed readings?</string>
     <string name="scale_faq_unclaimed_a">The scale can keep weighings made without a connection and assign them later. According to the manufacturer\'s guide it can hold up to 160, which has not been tested. This app cannot collect them yet.</string>
     <string name="scale_faq_connect_q">Bluetooth or gateway?</string>
-    <string name="scale_faq_connect_a">The connection of the scale to a phone is separate from a Bluetooth Mesh gateway. This app uses neither yet.</string>
+    <string name="scale_faq_connect_a">Live weigh-ins use Bluetooth on the phone. No Mesh gateway is required.</string>
     <string name="scale_faq_previous_q">Can I bring earlier data?</string>
     <string name="scale_faq_previous_a">Not automatically. Earlier weighings of other apps are not imported yet; you can add a weight by hand.</string>
     <string name="scale_faq_diagnose_q">The scale does not show up. What can I check?</string>
-    <string name="scale_faq_diagnose_a">Check batteries, Bluetooth on the phone and distance. This app does not search for the scale yet, so it will not appear here even when everything is fine.</string>
+    <string name="scale_faq_diagnose_a">Check the batteries, scale address and Nearby devices permission. Keep the listener open during the weigh-in.</string>
     <string name="scale_metric_weight">Weight</string>
     <string name="scale_about_weight">Total body weight at the moment of the weighing.</string>
     <string name="scale_metric_heart_rate">Heart rate</string>

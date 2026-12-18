@@ -1,0 +1,18 @@
+MiFitREA
+Copyright 2026 MiFitREA contributors
+
+This product includes formulas adapted from third-party work:
+
+bodymiscale (https://github.com/dckiller51/bodymiscale)
+  File: custom_components/bodymiscale/metrics/xiaomi_home.py
+  Body-composition formulas for the Xiaomi Body Composition Scale S400, contributed by RX14
+  (bodymiscale issue #474) from the scale firmware.
+  Licensed under the Apache License, Version 2.0.
+  Adapted (rewritten in Kotlin with different structure) in
+  app/src/main/java/dev/mifitrea/data/scaleprotocol/BodyCompositionCalculator.kt
+  Copy of the license: app/src/main/assets/licenses/apache-2.0.txt
+  (also at https://www.apache.org/licenses/LICENSE-2.0)
+
+The MiBeacon advertisement layout (service 0xFE95, object 0x6E16, AES-CCM nonce) was implemented from the
+public descriptions in ESPHome (xiaomi_body_scale) and Bluetooth-Devices/xiaomi-ble; no code from those
+projects is included.

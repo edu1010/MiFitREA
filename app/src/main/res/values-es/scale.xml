@@ -16,11 +16,11 @@
     <string name="scale_title_guide">Guía de la báscula</string>
     <string name="scale_device_title">Báscula de composición corporal Xiaomi S400</string>
     <string name="scale_connection_pending">Bluetooth pendiente</string>
-    <string name="scale_connection_body">Esta app todavía no se conecta con la báscula. Solo se muestran los registros guardados en este teléfono, así que nada de esto prueba que la báscula esté encendida, cerca o vinculada.</string>
+    <string name="scale_connection_body">La escucha de pesadas está desactivada en esta vista. El historial no indica si la báscula está cerca.</string>
     <string name="scale_demo_switch">Mostrar ejemplos DEMO</string>
     <string name="scale_demo_switch_body">Pesadas inventadas para explorar las pantallas. Nunca se mezclan con las reales y no se guardan.</string>
     <string name="scale_empty_title">Aún no hay pesadas</string>
-    <string name="scale_empty_body">Añade una pesada a mano o activa los ejemplos DEMO para explorar las pantallas. La lectura de la báscula por Bluetooth todavía no está disponible.</string>
+    <string name="scale_empty_body">Añade una pesada a mano o activa los ejemplos DEMO para explorar el informe.</string>
     <string name="scale_latest_title">Última pesada</string>
     <string name="scale_since_previous">%1$s desde la pesada del %2$s</string>
     <string name="scale_no_previous">No hay una pesada anterior con la que comparar.</string>
@@ -38,7 +38,7 @@
     <string name="scale_modes_title">Modos especiales</string>
     <string name="scale_modes_intro">Estos modos necesitan la propia báscula. Todavía no se pueden iniciar desde esta app y no se simula nada.</string>
     <string name="scale_mode_measure">Medición</string>
-    <string name="scale_mode_measure_body">Pesada y composición corporal en la báscula. Requiere conexión Bluetooth, todavía no disponible.</string>
+    <string name="scale_mode_measure_body">La medición se inicia en la báscula. La escucha experimental solo recibe anuncios de pesadas nuevas.</string>
     <string name="scale_mode_baby">Modo bebé</string>
     <string name="scale_mode_baby_body">Pesada de un adulto con un bebé en brazos. Requiere la báscula; todavía no disponible.</string>
     <string name="scale_mode_balance">Equilibrio</string>
@@ -46,7 +46,7 @@
     <string name="scale_mode_visitors">Visitantes</string>
     <string name="scale_mode_visitors_body">Esta app tiene un solo perfil por instalación, por lo que no se importan las pesadas de otras personas.</string>
     <string name="scale_mode_offline">Pesadas hechas sin conexión</string>
-    <string name="scale_mode_offline_body">La báscula puede guardar lecturas hasta recogerlas. Recogerlas requiere Bluetooth, todavía no disponible.</string>
+    <string name="scale_mode_offline_body">La recogida de pesadas anteriores almacenadas en la báscula sigue pendiente.</string>
     <string name="scale_report_count">%1$d de %2$d indicadores disponibles</string>
     <string name="scale_report_disclaimer">Estimaciones de la báscula o de la app, no un diagnóstico médico.</string>
     <string name="scale_group_main">Principales</string>
@@ -70,7 +70,7 @@
     <string name="scale_bmi_obese_range">Obesidad: 30 o más</string>
     <string name="scale_bmi_note">Límites generales para adultos. No valen para menores, y el IMC no distingue grasa de músculo.</string>
     <string name="scale_fat_bands_title">Rangos de grasa</string>
-    <string name="scale_fat_bands_body">Los rangos saludables de grasa dependen de la edad y el sexo, que esta app no conoce. No se muestra ninguna franja antes que una equivocada.</string>
+    <string name="scale_fat_bands_body">No hay franjas de referencia verificadas para este informe.</string>
     <string name="scale_trend_title">Evolución</string>
     <string name="scale_trend_none">No hay lecturas de este indicador.</string>
     <string name="scale_chart_summary">%1$s: %2$s, mínimo %3$s, máximo %4$s.</string>
@@ -149,11 +149,11 @@
     <string name="scale_faq_unclaimed_q">¿Qué son las lecturas sin reclamar?</string>
     <string name="scale_faq_unclaimed_a">La báscula puede guardar pesadas hechas sin conexión y asignarlas después. Según la guía del fabricante admite hasta 160, algo que no se ha probado. Esta app todavía no puede recogerlas.</string>
     <string name="scale_faq_connect_q">¿Bluetooth o pasarela?</string>
-    <string name="scale_faq_connect_a">La conexión de la báscula con un teléfono es independiente de una pasarela Bluetooth Mesh. Esta app todavía no usa ninguna de las dos.</string>
+    <string name="scale_faq_connect_a">La escucha de pesadas nuevas usa Bluetooth en el teléfono. No necesita pasarela Mesh.</string>
     <string name="scale_faq_previous_q">¿Puedo traer datos anteriores?</string>
     <string name="scale_faq_previous_a">No automáticamente. Las pesadas anteriores de otras apps todavía no se importan; puedes añadir un peso a mano.</string>
     <string name="scale_faq_diagnose_q">La báscula no aparece. ¿Qué puedo revisar?</string>
-    <string name="scale_faq_diagnose_a">Revisa las pilas, el Bluetooth del teléfono y la distancia. Esta app todavía no busca la báscula, así que no aparecerá aquí aunque todo esté bien.</string>
+    <string name="scale_faq_diagnose_a">Revisa las pilas, la dirección de la báscula y el permiso de dispositivos cercanos. Mantén abierta la escucha durante la pesada.</string>
     <string name="scale_metric_weight">Peso</string>
     <string name="scale_about_weight">Peso total del cuerpo en el momento de la pesada.</string>
     <string name="scale_metric_heart_rate">Pulso</string>

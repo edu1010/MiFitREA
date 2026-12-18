@@ -1,0 +1,36 @@
+<resources>
+    <string name="scan_title">Listen for my S400</string>
+    <string name="scan_intro">Experimental live weigh-ins. Listen for Bluetooth advertisements without changing pairing. The format still needs verification on this scale.</string>
+    <string name="scan_privacy">Only your scale for 45 seconds. Leave the key blank for a signal check. To read a weigh-in, enter your S400 key here. The address and key are never saved.</string>
+    <string name="scan_old">This test requires Android 12 or later.</string>
+    <string name="scan_grant">Allow nearby devices</string>
+    <string name="scan_permission">Nearby devices permission is missing. You can grant it in Settings.</string>
+    <string name="scan_mac">Scale Bluetooth address</string>
+    <string name="scan_key">Optional BLE key · 32 hex digits</string>
+    <string name="scan_start">Listen for 45 seconds</string>
+    <string name="scan_listening">Listening… Weigh yourself now and keep this screen open.</string>
+    <string name="scan_cancel">Cancel and return</string>
+    <string name="scan_done">Back to Scale</string>
+    <string name="scan_signal">MiBeacon v%1$d signal · product %2$s · %3$d B · %4$s. Identity unverified. No measurements read.</string>
+    <string name="scan_encrypted">encrypted</string>
+    <string name="scan_plain">unencrypted</string>
+    <string name="scan_unavailable">Could not listen. Check Bluetooth and try again.</string>
+    <string name="scan_timeout">No matching weigh-in arrived within 45 seconds. Check the address and move the scale closer.</string>
+    <string name="scan_auth">Message could not be verified. The key may be incorrect or the advertisement damaged.</string>
+    <string name="scan_format">Unrecognized model or format. Nothing saved.</string>
+    <string name="scan_conflict">Conflicting data for the same weigh-in. No records overwritten.</string>
+    <string name="scan_clock">Scale time is missing or differs by more than three minutes. Reading discarded to avoid stale records.</string>
+    <string name="scan_partial">Second packet missing. Weigh again. Nothing saved.</string>
+    <string name="scan_review">Review weigh-in · profile %1$d</string>
+    <string name="scan_estimate">Estimate body composition</string>
+    <string name="scan_note">Experimental estimates using both impedance readings. Your input is used only for this weigh-in. Save only if this measurement is yours.</string>
+    <string name="scan_height">Height in cm</string>
+    <string name="scan_age">Age in years</string>
+    <string name="scan_female">Female</string>
+    <string name="scan_male">Male</string>
+    <string name="scan_invalid">Check your profile. You can also disable estimates to save measurements only.</string>
+    <string name="scan_save">This is my weigh-in, save it</string>
+    <string name="scan_saved">Weigh-in saved on this phone.</string>
+    <string name="scan_same">This weigh-in was already saved.</string>
+    <string name="scan_retry">Try again</string>
+</resources>

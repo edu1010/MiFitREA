@@ -1,0 +1,36 @@
+<resources>
+    <string name="scan_title">Escuchar mi S400</string>
+    <string name="scan_intro">Prueba experimental para pesadas nuevas. Escucha anuncios Bluetooth sin cambiar el vínculo. El formato aún debe verificarse en esta báscula.</string>
+    <string name="scan_privacy">Solo tu báscula durante 45 segundos. Deja la clave vacía para comprobar la señal. Para leer una pesada, introduce aquí la clave de tu S400. La dirección y la clave no se guardan.</string>
+    <string name="scan_old">Esta prueba requiere Android 12 o superior.</string>
+    <string name="scan_grant">Permitir dispositivos cercanos</string>
+    <string name="scan_permission">Falta permiso para dispositivos cercanos. Puedes concederlo en Ajustes.</string>
+    <string name="scan_mac">Dirección Bluetooth de la báscula</string>
+    <string name="scan_key">Clave BLE opcional · 32 dígitos hexadecimales</string>
+    <string name="scan_start">Escuchar 45 segundos</string>
+    <string name="scan_listening">Escuchando… Pésate ahora y mantén la pantalla abierta.</string>
+    <string name="scan_cancel">Cancelar y volver</string>
+    <string name="scan_done">Volver a Báscula</string>
+    <string name="scan_signal">Señal MiBeacon v%1$d · producto %2$s · %3$d B · %4$s. Sin verificar la identidad. No se han leído mediciones.</string>
+    <string name="scan_encrypted">cifrada</string>
+    <string name="scan_plain">sin cifrar</string>
+    <string name="scan_unavailable">No se pudo escuchar. Comprueba el Bluetooth y vuelve a intentarlo.</string>
+    <string name="scan_timeout">No llegó una pesada compatible en 45 segundos. Comprueba la dirección y acerca la báscula.</string>
+    <string name="scan_auth">No se pudo verificar el mensaje. Puede que la clave sea incorrecta o el anuncio esté dañado.</string>
+    <string name="scan_format">Formato o modelo no reconocido. No se guardó nada.</string>
+    <string name="scan_conflict">Datos incompatibles para la misma pesada. No se ha sobrescrito ningún registro.</string>
+    <string name="scan_clock">Falta la hora de la báscula o difiere más de tres minutos. Se descartó la lectura para evitar registros antiguos.</string>
+    <string name="scan_partial">Falta el segundo paquete. Repite la pesada. No se guardó nada.</string>
+    <string name="scan_review">Revisa la pesada · perfil %1$d</string>
+    <string name="scan_estimate">Estimar composición corporal</string>
+    <string name="scan_note">Estimaciones experimentales con las dos impedancias. El perfil introducido solo se usa para esta pesada. Guarda únicamente si reconoces la medición como tuya.</string>
+    <string name="scan_height">Altura en cm</string>
+    <string name="scan_age">Edad en años</string>
+    <string name="scan_female">Mujer</string>
+    <string name="scan_male">Hombre</string>
+    <string name="scan_invalid">Revisa los datos del perfil. También puedes desactivar las estimaciones para guardar solo la medición.</string>
+    <string name="scan_save">Es mi pesada, guardar</string>
+    <string name="scan_saved">Pesada guardada en este teléfono.</string>
+    <string name="scan_same">Esta pesada ya estaba guardada.</string>
+    <string name="scan_retry">Reintentar</string>
+</resources>

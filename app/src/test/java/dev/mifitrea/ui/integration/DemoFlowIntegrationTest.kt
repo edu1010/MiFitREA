@@ -349,7 +349,7 @@ class DemoFlowIntegrationTest {
             .requestedPermissions.orEmpty()
         val expected = setOf("EXERCISE", "DISTANCE", "STEPS", "SPEED", "HEART_RATE", "ACTIVE_CALORIES_BURNED")
             .map { "android.permission.health.READ_$it" }.toSet()
-        val bluetooth = setOf("android.permission.BLUETOOTH_CONNECT", "android.permission.BLUETOOTH")
+        val bluetooth = setOf("android.permission.BLUETOOTH_CONNECT", "android.permission.BLUETOOTH", "android.permission.BLUETOOTH_SCAN")
         val platform = declared.filter { it.startsWith("android.permission.") }.toSet()
         assertTrue("Bluetooth Connect declared", "android.permission.BLUETOOTH_CONNECT" in platform)
         assertEquals(expected, platform - bluetooth)

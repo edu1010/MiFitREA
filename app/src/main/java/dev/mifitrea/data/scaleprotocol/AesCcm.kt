@@ -18,8 +18,8 @@ object AesCcm {
 
     /** Devuelve texto cifrado seguido de la etiqueta de [tagLength] bytes. */
     fun encrypt(key: ByteArray, nonce: ByteArray, aad: ByteArray, plaintext: ByteArray, tagLength: Int): ByteArray {
-        val aes = blockCipher(key)
         val lengthBytes = check(key, nonce, tagLength, plaintext.size)
+        val aes = blockCipher(key)
         val tag = mac(aes, nonce, aad, plaintext, tagLength, lengthBytes)
         val out = ctr(aes, nonce, lengthBytes, plaintext)
         val s0 = aes.doFinal(counterBlock(nonce, lengthBytes, 0))
@@ -29,9 +29,9 @@ object AesCcm {
     /** Texto plano, o null si la etiqueta no coincide (clave errónea o datos alterados). */
     fun decrypt(key: ByteArray, nonce: ByteArray, aad: ByteArray, ciphertextAndTag: ByteArray, tagLength: Int): ByteArray? {
         if (ciphertextAndTag.size < tagLength) return null
-        val aes = blockCipher(key)
         val textLength = ciphertextAndTag.size - tagLength
         val lengthBytes = check(key, nonce, tagLength, textLength)
+        val aes = blockCipher(key)
         val plaintext = ctr(aes, nonce, lengthBytes, ciphertextAndTag.copyOfRange(0, textLength))
         val s0 = aes.doFinal(counterBlock(nonce, lengthBytes, 0))
         val expected = mac(aes, nonce, aad, plaintext, tagLength, lengthBytes)
